@@ -1,0 +1,77 @@
+2026-12-02 17:53:50,022 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:50,023 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:50,154 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:50,154 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:50,155 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:50,155 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:50,156 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:50,156 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:50,272 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:50,272 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:50,285 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:50,285 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:50,288 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:50,288 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:50,293 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:50,293 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:53,955 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:53,959 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:53,959 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:53,959 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:53,959 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:53,965 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:53,965 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:54,437 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:54,441 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:54,441 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:54,441 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:54,442 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:54,449 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:54,450 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:54,984 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:54,988 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:54,988 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:54,988 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:54,988 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:54,995 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:54,996 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:55,057 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:55,061 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:55,062 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:55,062 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:55,062 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:55,074 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:55,074 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:56,116 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:56,121 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:56,121 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:56,121 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:56,121 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:56,127 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:56,127 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:53:59,409 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:53:59,412 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:53:59,412 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:53:59,413 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-02 17:53:59,413 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-02 17:53:59,418 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-02 17:53:59,418 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-02 17:54:00,565 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:54:00,569 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:54:00,570 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:54:02,949 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:54:02,953 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:54:02,953 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:54:03,002 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:54:03,006 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:54:03,006 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:54:03,561 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-02 17:54:03,565 - INFO - runners.py:2293 - Closing runner...
+2026-12-02 17:54:03,565 - INFO - runners.py:2319 - Runner closed.
+2026-12-02 17:54:03,599 - INFO - local_eval_set_results_manager.py:73 - Writing eval result to file: /home/xbill/multi-agent-loop-evals/results/20261202T225322Z/adk/judge/.adk/eval_history/judge_judge_1796252043.5994503.evalset_result.json
+Using evaluation criteria: criteria={'judge_verdict_match': 1.0} custom_metrics={'judge_verdict_match': CustomMetricConfig(code_config=CodeConfig(name='mal_evals.adk_metrics.judge_verdict_match'), metric_info=None, description="1.0 when the judge's JSON status equals the labeled status.")} user_simulator_config=None live_model_config=None multi_run_config=None parallelism=None
+*********************************************************************
+Eval Run Summary
+judge:
+  Tests passed: 9
+  Tests failed: 1

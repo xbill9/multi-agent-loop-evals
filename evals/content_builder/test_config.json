@@ -1,0 +1,40 @@
+{
+  "criteria": {
+    "course_structure_ok": 1.0,
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-2.5-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "uses_findings",
+          "rubric_content": {
+            "text_property": "The course is built from the facts in the research findings and does not contradict them."
+          }
+        },
+        {
+          "rubric_id": "sections_have_content",
+          "rubric_content": {
+            "text_property": "Every ## section has explanatory bullets or paragraphs under it, not just a heading."
+          }
+        },
+        {
+          "rubric_id": "on_topic",
+          "rubric_content": {
+            "text_property": "The course addresses the topic the user asked for."
+          }
+        }
+      ]
+    }
+  },
+  "custom_metrics": {
+    "course_structure_ok": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.course_structure_ok"
+      },
+      "description": "1.0 when the course has exactly one # title, at least 3 ## sections and no doubled heading markers."
+    }
+  }
+}

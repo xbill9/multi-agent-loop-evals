@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "researcher_searched": 1.0,
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-2.5-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "specific_facts",
+          "rubric_content": {
+            "text_property": "The response gives specific facts such as names, dates or numbers, not only general statements."
+          }
+        },
+        {
+          "rubric_id": "on_topic",
+          "rubric_content": {
+            "text_property": "The response stays on the topic the user asked about."
+          }
+        }
+      ]
+    }
+  },
+  "custom_metrics": {
+    "researcher_searched": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.researcher_searched"
+      },
+      "description": "1.0 when the reply carries Google Search grounding metadata with at least one query."
+    }
+  }
+}

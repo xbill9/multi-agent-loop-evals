@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "judge_verdict_match": 1.0
+  },
+  "custom_metrics": {
+    "judge_verdict_match": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.judge_verdict_match"
+      },
+      "description": "1.0 when the judge's JSON status equals the labeled status."
+    }
+  }
+}
