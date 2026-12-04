@@ -1,0 +1,320 @@
+[
+  {
+    "agent": "researcher",
+    "eval_set_result_id": "researcher_researcher_1796411964.091017",
+    "cases": 4,
+    "passed": 4,
+    "case_results": [
+      {
+        "eval_id": "a2a_protocol",
+        "passed": true,
+        "metrics": {
+          "researcher_searched": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 2024.0,
+          "invocation_duration_v1": 12.293
+        },
+        "reply_chars": 4197,
+        "grounding": {
+          "search_queries": 4,
+          "sources": 11,
+          "ok": true
+        }
+      },
+      {
+        "eval_id": "history_of_coffee",
+        "passed": true,
+        "metrics": {
+          "researcher_searched": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 2044.0,
+          "invocation_duration_v1": 11.983
+        },
+        "reply_chars": 4916,
+        "grounding": {
+          "search_queries": 5,
+          "sources": 19,
+          "ok": true
+        }
+      },
+      {
+        "eval_id": "photosynthesis_stages",
+        "passed": true,
+        "metrics": {
+          "researcher_searched": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1788.0,
+          "invocation_duration_v1": 10.561
+        },
+        "reply_chars": 3405,
+        "grounding": {
+          "search_queries": 3,
+          "sources": 20,
+          "ok": true
+        }
+      },
+      {
+        "eval_id": "tokyo_population_2020",
+        "passed": true,
+        "metrics": {
+          "researcher_searched": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1204.0,
+          "invocation_duration_v1": 6.418
+        },
+        "reply_chars": 1413,
+        "grounding": {
+          "search_queries": 3,
+          "sources": 5,
+          "ok": true
+        }
+      }
+    ],
+    "searched": 4,
+    "search_queries": 15
+  },
+  {
+    "agent": "judge",
+    "eval_set_result_id": "judge_judge_1796411980.220213",
+    "cases": 10,
+    "passed": 9,
+    "case_results": [
+      {
+        "eval_id": "fail_coffee_vague",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 518.0,
+          "invocation_duration_v1": 2.718
+        },
+        "reply_chars": 796,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 571.0,
+          "invocation_duration_v1": 2.861
+        },
+        "reply_chars": 448,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 555.0,
+          "invocation_duration_v1": 2.665
+        },
+        "reply_chars": 471,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 535.0,
+          "invocation_duration_v1": 3.205
+        },
+        "reply_chars": 666,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 513.0,
+          "invocation_duration_v1": 2.717
+        },
+        "reply_chars": 616,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "passed": false,
+        "metrics": {
+          "judge_verdict_match": 0.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1640.0,
+          "invocation_duration_v1": 7.176
+        },
+        "reply_chars": 718,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 763.0,
+          "invocation_duration_v1": 3.357
+        },
+        "reply_chars": 338,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 753.0,
+          "invocation_duration_v1": 2.538
+        },
+        "reply_chars": 297,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 718.0,
+          "invocation_duration_v1": 2.688
+        },
+        "reply_chars": 417,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 655.0,
+          "invocation_duration_v1": 2.111
+        },
+        "reply_chars": 269,
+        "verdict": "pass"
+      }
+    ],
+    "verdicts_correct": 9,
+    "misses": [
+      {
+        "eval_id": "pass_coffee",
+        "expected": "pass",
+        "got": "fail"
+      }
+    ]
+  },
+  {
+    "agent": "content_builder",
+    "eval_set_result_id": "content_builder_content_builder_1796412000.1917148",
+    "cases": 4,
+    "passed": 4,
+    "case_results": [
+      {
+        "eval_id": "course_aqueducts",
+        "passed": true,
+        "metrics": {
+          "course_structure_ok": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 2214.0,
+          "invocation_duration_v1": 10.437
+        },
+        "reply_chars": 4959,
+        "structure": {
+          "h1": 1,
+          "h2": 6,
+          "doubled": 0,
+          "ok": true,
+          "problems": []
+        }
+      },
+      {
+        "eval_id": "course_coffee",
+        "passed": true,
+        "metrics": {
+          "course_structure_ok": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 2309.0,
+          "invocation_duration_v1": 9.877
+        },
+        "reply_chars": 4807,
+        "structure": {
+          "h1": 1,
+          "h2": 6,
+          "doubled": 0,
+          "ok": true,
+          "problems": []
+        }
+      },
+      {
+        "eval_id": "course_photosynthesis",
+        "passed": true,
+        "metrics": {
+          "course_structure_ok": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 2232.0,
+          "invocation_duration_v1": 9.307
+        },
+        "reply_chars": 4757,
+        "structure": {
+          "h1": 1,
+          "h2": 7,
+          "doubled": 0,
+          "ok": true,
+          "problems": []
+        }
+      },
+      {
+        "eval_id": "course_tcp",
+        "passed": true,
+        "metrics": {
+          "course_structure_ok": 1.0,
+          "rubric_based_final_response_quality_v1": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1923.0,
+          "invocation_duration_v1": 8.094
+        },
+        "reply_chars": 4431,
+        "structure": {
+          "h1": 1,
+          "h2": 7,
+          "doubled": 0,
+          "ok": true,
+          "problems": []
+        }
+      }
+    ],
+    "structure_ok": 4,
+    "doubled_markers": 0
+  }
+]

@@ -2,6 +2,10 @@
 
 Measured results, newest first.
 
+## 2026-12-04: second run, `make eval BACKEND=gemini`
+
+Results in `results/20261204T191902Z/`, 60 s: researcher 4 of 4, judge 9 of 10, content builder 4 of 4. The judge's miss is `pass_coffee` again, labeled pass and judged fail: across 3 runs of that case, fail 2 times and pass once.
+
 ## 2026-12-02: first run of the three evalsets
 
 Setup: google-adk 2.15.0 (`google-adk[eval]`), a2a-sdk 1.3.1, Python 3.14.7, agents from `xbill9/multi-agent-loop` `codelab-complete/agents` at its `main` (model `gemini-3-flash-preview` as each `agent.py` hardcodes). Rubric judge `gemini-2.5-flash`, 3 samples.

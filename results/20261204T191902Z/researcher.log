@@ -1,0 +1,59 @@
+2026-12-04 14:19:07,515 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 14:19:07,516 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-04 14:19:07,681 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 14:19:07,681 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-04 14:19:07,682 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 14:19:07,682 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-04 14:19:07,683 - INFO - plugin_manager.py:136 - Plugin 'request_intercepter_plugin' registered.
+2026-12-04 14:19:07,683 - INFO - plugin_manager.py:136 - Plugin 'ensure_retry_options' registered.
+2026-12-04 14:19:07,808 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:07,808 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-04 14:19:07,818 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:07,818 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-04 14:19:07,820 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:07,820 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-04 14:19:07,821 - INFO - google_llm.py:264 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:07,821 - INFO - models.py:8596 - AFC is enabled with max remote calls: 10.
+2026-12-04 14:19:14,098 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:14,102 - INFO - runners.py:2293 - Closing runner...
+2026-12-04 14:19:14,102 - INFO - runners.py:2319 - Runner closed.
+2026-12-04 14:19:18,239 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:18,244 - INFO - runners.py:2293 - Closing runner...
+2026-12-04 14:19:18,245 - INFO - runners.py:2319 - Runner closed.
+2026-12-04 14:19:19,657 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:19,667 - INFO - runners.py:2293 - Closing runner...
+2026-12-04 14:19:19,667 - INFO - runners.py:2319 - Runner closed.
+2026-12-04 14:19:19,808 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:19,811 - INFO - runners.py:2293 - Closing runner...
+2026-12-04 14:19:19,812 - INFO - runners.py:2319 - Runner closed.
+2026-12-04 14:19:19,859 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:19,885 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:19,913 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:19,935 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:21,158 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:21,160 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:21,186 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:21,187 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:21,323 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:21,324 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:21,392 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:21,393 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:22,289 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:22,290 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:22,375 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:22,377 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:22,485 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:22,486 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:22,653 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:22,654 - INFO - google_llm.py:264 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-04 14:19:23,432 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:23,603 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:23,869 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:24,081 - INFO - google_llm.py:374 - Response received from the model.
+2026-12-04 14:19:24,091 - INFO - local_eval_set_results_manager.py:73 - Writing eval result to file: /home/xbill/multi-agent-loop-evals/results/20261204T191902Z/adk/researcher/.adk/eval_history/researcher_researcher_1796411964.091017.evalset_result.json
+Using evaluation criteria: criteria={'researcher_searched': 1.0, 'rubric_based_final_response_quality_v1': BaseCriterion(threshold=0.8, include_intermediate_responses_in_final=False, judge_model_options={'judge_model': 'gemini-2.5-flash', 'num_samples': 3}, rubrics=[{'rubric_id': 'specific_facts', 'rubric_content': {'text_property': 'The response gives specific facts such as names, dates or numbers, not only general statements.'}}, {'rubric_id': 'on_topic', 'rubric_content': {'text_property': 'The response stays on the topic the user asked about.'}}])} custom_metrics={'researcher_searched': CustomMetricConfig(code_config=CodeConfig(name='mal_evals.adk_metrics.researcher_searched'), metric_info=None, description='1.0 when the reply carries Google Search grounding metadata with at least one query.')} user_simulator_config=None live_model_config=None multi_run_config=None parallelism=None
+*********************************************************************
+Eval Run Summary
+researcher:
+  Tests passed: 4
+  Tests failed: 0
