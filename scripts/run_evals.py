@@ -7,7 +7,12 @@ then computed here, in code, from those files: pass counts per agent, the
 judge's verdict accuracy with every miss listed, the course structure counts
 and the researcher's search counts.
 
-usage: run_evals.py [AGENT ...] [--out DIR] [--summarize DIR]
+With --num-runs N every case runs N times (ADK's --num_runs) and each case is
+reported as k of N runs passed with a 95% Wilson interval, all computed here.
+The agents' git commit, model names, ADK version and backend are recorded in
+run.json so a run can be tied to exactly what it measured.
+
+usage: run_evals.py [AGENT ...] [--num-runs N] [--out DIR] [--summarize DIR]
 """
 
 import argparse
@@ -24,6 +29,7 @@ sys.path.insert(0, str(REPO))
 from mal_evals.scorers import course_structure  # noqa: E402
 from mal_evals.scorers import grounding_counts  # noqa: E402
 from mal_evals.scorers import parse_verdict  # noqa: E402
+from mal_evals.scorers import wilson_interval  # noqa: E402
 
 AGENTS = ["researcher", "judge", "content_builder"]
 PASSED = 1  # EvalStatus.PASSED in ADK's result files
@@ -57,7 +63,10 @@ def labels(agent: str) -> dict[str, str]:
 def summarize_agent(out: Path, agent: str) -> dict:
     result = latest_result(out, agent)
     cases = []
-    for case in sorted(result["eval_case_results"], key=lambda c: c["eval_id"]):
+    ordered = sorted(
+        result["eval_case_results"], key=lambda c: (c["eval_id"], c.get("repetition_index") or 0)
+    )
+    for case in ordered:
         metrics = {m["metric_name"]: m.get("score") for m in case["overall_eval_metric_results"]}
         per_invocation = case["eval_metric_result_per_invocation"]
         # A case whose inference crashed has no invocation; it counts as failed.
@@ -65,6 +74,7 @@ def summarize_agent(out: Path, agent: str) -> dict:
         reply = text_of(inv.get("final_response"))
         row = {
             "eval_id": case["eval_id"],
+            "run": case.get("repetition_index") or 0,
             "passed": case["final_eval_status"] == PASSED,
             "metrics": metrics,
             "reply_chars": len(reply),
@@ -80,21 +90,47 @@ def summarize_agent(out: Path, agent: str) -> dict:
             row["grounding"] = grounding_counts([e.get("grounding_metadata") for e in events])
         cases.append(row)
 
+    want = labels(agent) if agent == "judge" else {}
+    per_case = {}
+    for c in cases:
+        p = per_case.setdefault(c["eval_id"], {"eval_id": c["eval_id"], "runs": 0, "passed": 0, "errors": 0})
+        p["runs"] += 1
+        p["passed"] += c["passed"]
+        p["errors"] += "error" in c
+        if agent == "judge":
+            p["expected"] = want[c["eval_id"]]
+            key = c["verdict"] or "unparsable"
+            p.setdefault("verdicts", {})
+            p["verdicts"][key] = p["verdicts"].get(key, 0) + 1
+    for p in per_case.values():
+        lo, hi = wilson_interval(p["passed"], p["runs"])
+        p["pass_rate"] = p["passed"] / p["runs"]
+        p["wilson95"] = [round(lo, 4), round(hi, 4)]
+
+    runs_total = len(cases)
+    runs_passed = sum(c["passed"] for c in cases)
+    lo, hi = wilson_interval(runs_passed, runs_total)
     summary = {
         "agent": agent,
         "eval_set_result_id": result["eval_set_result_id"],
-        "cases": len(cases),
-        "passed": sum(c["passed"] for c in cases),
+        "cases": len(per_case),
+        "runs_per_case": sorted({p["runs"] for p in per_case.values()}),
+        "case_runs": runs_total,
+        "case_runs_passed": runs_passed,
+        "case_runs_errored": sum("error" in c for c in cases),
+        "pass_rate": runs_passed / runs_total if runs_total else None,
+        "wilson95": [round(lo, 4), round(hi, 4)],
+        "cases_passed_every_run": sum(p["passed"] == p["runs"] for p in per_case.values()),
+        "per_case": list(per_case.values()),
         "case_results": cases,
     }
     if agent == "judge":
-        want = labels(agent)
         misses = [
-            {"eval_id": c["eval_id"], "expected": want[c["eval_id"]], "got": c["verdict"]}
+            {"eval_id": c["eval_id"], "run": c["run"], "expected": want[c["eval_id"]], "got": c["verdict"]}
             for c in cases
             if c["verdict"] != want[c["eval_id"]]
         ]
-        summary["verdicts_correct"] = len(cases) - len(misses)
+        summary["verdicts_correct"] = runs_total - len(misses)
         summary["misses"] = misses
     if agent == "content_builder":
         summary["structure_ok"] = sum(c["structure"]["ok"] for c in cases)
@@ -105,11 +141,12 @@ def summarize_agent(out: Path, agent: str) -> dict:
     return summary
 
 
-def run_agent(out: Path, agent: str) -> int:
+def run_agent(out: Path, agent: str, num_runs: int) -> int:
     log = out / f"{agent}.log"
     cmd = [
         "adk", "eval", f"agents/{agent}", f"evals/{agent}/{agent}.evalset.json",
         "--eval_storage_uri", f"file://{out / 'adk'}",
+        "--num_runs", str(num_runs),
     ]
     pythonpath = os.pathsep.join(filter(None, [str(REPO), os.environ.get("PYTHONPATH")]))
     env = {**os.environ, "PYTHONPATH": pythonpath}
@@ -121,26 +158,69 @@ def run_agent(out: Path, agent: str) -> int:
     return code
 
 
+def pct(x: float) -> str:
+    return f"{100 * x:.0f}%"
+
+
 def print_table(summaries: list[dict]) -> None:
     print()
-    print(f"{'agent':<16}{'cases passed':<14}detail")
     for s in summaries:
+        n = s["case_runs"]
+        lo, hi = s["wilson95"]
+        print(
+            f"{s['agent']}: {s['case_runs_passed']} of {n} case runs passed "
+            f"({pct(s['pass_rate'])}, 95% CI {pct(lo)} to {pct(hi)}), "
+            f"{s['cases_passed_every_run']} of {s['cases']} cases passed every run, "
+            f"{s['case_runs_errored']} runs errored"
+        )
         if s["agent"] == "judge":
-            detail = f"{s['verdicts_correct']} of {s['cases']} verdicts correct"
+            print(f"    verdicts correct {s['verdicts_correct']} of {n}")
         elif s["agent"] == "content_builder":
-            detail = (
-                f"structure ok {s['structure_ok']} of {s['cases']}, doubled markers {s['doubled_markers']}"
-            )
+            print(f"    structure ok {s['structure_ok']} of {n}, doubled markers {s['doubled_markers']}")
         else:
-            detail = f"searched {s['searched']} of {s['cases']}, {s['search_queries']} queries"
-        print(f"{s['agent']:<16}{str(s['passed']) + ' of ' + str(s['cases']):<14}{detail}")
-        for c in s["case_results"]:
-            scores = ", ".join(
-                f"{k}={v:g}" for k, v in c["metrics"].items() if v is not None and k not in EFFICIENCY
+            print(f"    searched {s['searched']} of {n}, {s['search_queries']} queries")
+        for p in s["per_case"]:
+            lo, hi = p["wilson95"]
+            extra = ""
+            if "verdicts" in p:
+                extra = f"  expected {p['expected']}, got " + ", ".join(
+                    f"{k} {v}" for k, v in sorted(p["verdicts"].items())
+                )
+            print(
+                f"    {p['eval_id']:<30}{p['passed']:>3} of {p['runs']:<3}"
+                f"CI {pct(lo):>4} to {pct(hi):>4}{extra}"
             )
-            print(f"    {'PASS' if c['passed'] else 'FAIL'} {c['eval_id']}: {scores or c.get('error', '')}")
-        for m in s.get("misses", []):
-            print(f"    miss: {m['eval_id']} expected {m['expected']}, got {m['got']}")
+
+
+def provenance(agents: list[str], num_runs: int) -> dict:
+    """What a run measured: agent commit, models, ADK version, backend."""
+    agents_dir = Path(os.environ.get("AGENTS_DIR", REPO.parent / "multi-agent-loop/codelab-complete/agents"))
+
+    def git(*a: str) -> str:
+        r = subprocess.run(["git", "-C", str(agents_dir), *a], capture_output=True, text=True)
+        return r.stdout.strip()
+
+    models = {}
+    for agent in agents:
+        src = (agents_dir / agent / "agent.py").read_text()
+        found = [line.split("=", 1)[1].strip().strip("\"'") for line in src.splitlines()
+                 if line.startswith("MODEL =")]
+        models[agent] = found[0] if found else None
+    from importlib.metadata import version
+
+    return {
+        "started_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "num_runs": num_runs,
+        "agents": agents,
+        "agents_dir": str(agents_dir),
+        "agents_commit": git("rev-parse", "HEAD"),
+        "agents_dirty": bool(git("status", "--porcelain", "--", ".")),
+        "models": models,
+        "backend": "vertex" if os.environ.get("GOOGLE_GENAI_USE_VERTEXAI", "").lower() == "true"
+        else "gemini",
+        "google_adk": version("google-adk"),
+        "python": sys.version.split()[0],
+    }
 
 
 def main() -> int:
@@ -148,6 +228,7 @@ def main() -> int:
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
     ap.add_argument("agents", nargs="*", default=AGENTS, choices=AGENTS)
+    ap.add_argument("--num-runs", type=int, default=1, help="runs per case (ADK --num_runs)")
     ap.add_argument("--out", type=Path, help="results directory (default results/<UTC timestamp>)")
     ap.add_argument("--summarize", type=Path, help="only summarize an existing results directory")
     args = ap.parse_args()
@@ -159,8 +240,9 @@ def main() -> int:
         out = (args.out or REPO / "results" / time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())).resolve()
         out.mkdir(parents=True, exist_ok=True)
         agents = args.agents
+        (out / "run.json").write_text(json.dumps(provenance(agents, args.num_runs), indent=2) + "\n")
         for agent in agents:
-            run_agent(out, agent)
+            run_agent(out, agent, args.num_runs)
 
     summaries = []
     for agent in agents:
@@ -171,7 +253,7 @@ def main() -> int:
     (out / "summary.json").write_text(json.dumps(summaries, indent=2) + "\n")
     print_table(summaries)
     print(f"\nsummary: {(out / 'summary.json').relative_to(REPO) if out.is_relative_to(REPO) else out}")
-    return 0 if summaries and all(s["passed"] == s["cases"] for s in summaries) else 1
+    return 0 if summaries and all(s["case_runs_passed"] == s["case_runs"] for s in summaries) else 1
 
 
 if __name__ == "__main__":

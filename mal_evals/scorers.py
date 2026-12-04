@@ -88,3 +88,18 @@ def grounding_counts(grounding_metadatas: list[dict]) -> dict:
         queries += len(gm.get("web_search_queries") or [])
         chunks += len(gm.get("grounding_chunks") or [])
     return {"search_queries": queries, "sources": chunks, "ok": queries > 0}
+
+
+def wilson_interval(k: int, n: int, z: float = 1.959964) -> tuple[float, float]:
+    """95% Wilson score interval for k successes in n trials, as (low, high).
+
+    Used for per-case pass rates over repeated runs: with 20 runs, 20 of 20
+    still leaves a low end near 0.84, which is the point of reporting it.
+    """
+    if n <= 0:
+        return (0.0, 1.0)
+    p = k / n
+    denom = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / denom
+    return (max(0.0, centre - half), min(1.0, centre + half))

@@ -2,6 +2,30 @@
 
 Measured results, newest first.
 
+## 2026-12-04: 20 runs per case, `make eval BACKEND=gemini NUM_RUNS=20`
+
+Results in `results/20261204T223620Z/` (`run.json`, `summary.json`, ADK result files, logs). Setup from `run.json`: agents at `multi-agent-loop` `4f7cc2c`, clean checkout, all three on `gemini-3-flash-preview`, google-adk 2.15.0, Gemini API. Every case ran 20 times, each in its own session (repetition indexes 0 to 19, 360 distinct sessions), 0 errored. 12 min 45 s wall time.
+
+| Agent | Case runs passed | 95% CI | Cases passed every run |
+| --- | --- | --- | --- |
+| researcher | 80 of 80 | 95% to 100% | 4 of 4 |
+| judge | 197 of 200 | 96% to 99% | 9 of 10 |
+| content_builder | 80 of 80 | 95% to 100% | 4 of 4 |
+
+Judge by label: fail-labeled cases 100 of 100 judged fail (96% to 100%); pass-labeled cases 97 of 100 judged pass (92% to 99%). All 3 misses are `pass_coffee`: 17 of 20 pass (64% to 95%). In each of the 3 failing runs the feedback asks for the same things: slavery and colonial labour on plantations, the "three waves of coffee", and in one run the coffee rust epidemic. The other 9 cases gave the same verdict in 20 of 20 runs.
+
+The three earlier single runs of `pass_coffee` that have results directories (`20261202T225322Z` fail, `20261204T191902Z` fail, `20261204T214403Z` pass) are consistent with this rate: at a 3-in-20 fail rate, 2 or more fails in 3 runs has probability 0.061. Pooled, the case passed 18 of 23 evidenced runs (58% to 90%).
+
+Researcher: searched in 80 of 80 runs, 329 search queries in total. Content builder: structure ok 80 of 80, 0 doubled heading markers.
+
+Limit of these numbers: the rubric metric (`gemini-2.5-flash`, 3 samples) scored 1.0 on all 160 researcher and content builder runs, and neither evalset has a case built to fail. So 80 of 80 shows those agents meet the checks, but it does not show the rubric would mark a bad answer down. The judge evalset has 5 fail-labeled cases, and its numbers do show it separating good findings from bad.
+
+Correction to the 2026-12-02 entry: the "earlier single-case run the same day" that judged `pass_coffee` pass has no results directory, so it is left out of the counts above.
+
+## 2026-12-04: judge only, `make eval-judge BACKEND=gemini`
+
+Results in `results/20261204T214403Z/`: 10 of 10, `pass_coffee` judged pass. One run per case; see the 20-run entry above for rates.
+
 ## 2026-12-04: second run, `make eval BACKEND=gemini`
 
 Results in `results/20261204T191902Z/`, 60 s: researcher 4 of 4, judge 9 of 10, content builder 4 of 4. The judge's miss is `pass_coffee` again, labeled pass and judged fail: across 3 runs of that case, fail 2 times and pass once.

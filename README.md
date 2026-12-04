@@ -25,7 +25,9 @@ make eval       # live: calls Gemini
 
 One agent at a time: `make eval-researcher`, `make eval-judge`, `make eval-content`.
 
-Each run writes `results/<UTC timestamp>/`: ADK's raw result files under `adk/`, one `adk eval` log per agent, and `summary.json`, whose counts are computed by `scripts/run_evals.py`. `make eval` exits non-zero when any case fails.
+Repeated runs: `make eval NUM_RUNS=20` runs every case 20 times (ADK `--num_runs`) and reports each case as k of 20 passed with a 95% Wilson interval. One run per case cannot tell a steady result from a lucky one.
+
+Each run writes `results/<UTC timestamp>/`: ADK's raw result files under `adk/`, one `adk eval` log per agent, `run.json` (agents commit, models, ADK version, backend, runs per case) and `summary.json`, whose counts are computed by `scripts/run_evals.py`. `make eval` exits non-zero when any case fails.
 
 ## Cloud Shell
 

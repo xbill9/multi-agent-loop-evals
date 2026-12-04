@@ -1,0 +1,315 @@
+[
+  {
+    "agent": "judge",
+    "eval_set_result_id": "judge_judge_1796420658.2587616",
+    "cases": 10,
+    "runs_per_case": [
+      1
+    ],
+    "case_runs": 10,
+    "case_runs_passed": 10,
+    "case_runs_errored": 0,
+    "pass_rate": 1.0,
+    "wilson95": [
+      0.7225,
+      1.0
+    ],
+    "cases_passed_every_run": 10,
+    "per_case": [
+      {
+        "eval_id": "fail_coffee_vague",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_coffee",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "runs": 1,
+        "passed": 1,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 1
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.2065,
+          1.0
+        ]
+      }
+    ],
+    "case_results": [
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 471.0,
+          "invocation_duration_v1": 2.386
+        },
+        "reply_chars": 453,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 423.0,
+          "invocation_duration_v1": 2.328
+        },
+        "reply_chars": 455,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 469.0,
+          "invocation_duration_v1": 2.376
+        },
+        "reply_chars": 503,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 606.0,
+          "invocation_duration_v1": 3.488
+        },
+        "reply_chars": 603,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 472.0,
+          "invocation_duration_v1": 2.245
+        },
+        "reply_chars": 463,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 987.0,
+          "invocation_duration_v1": 3.44
+        },
+        "reply_chars": 455,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 775.0,
+          "invocation_duration_v1": 2.421
+        },
+        "reply_chars": 312,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 782.0,
+          "invocation_duration_v1": 2.53
+        },
+        "reply_chars": 372,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 737.0,
+          "invocation_duration_v1": 2.975
+        },
+        "reply_chars": 350,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 861.0,
+          "invocation_duration_v1": 2.972
+        },
+        "reply_chars": 365,
+        "verdict": "pass"
+      }
+    ],
+    "verdicts_correct": 10,
+    "misses": []
+  }
+]

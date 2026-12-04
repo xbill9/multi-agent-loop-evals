@@ -9,6 +9,8 @@ REPO_URL   := https://github.com/xbill9/multi-agent-loop
 #   gemini: the Gemini API with a key read from GEMINI_KEY_FILE.
 BACKEND         ?= vertex
 GEMINI_KEY_FILE ?= $(HOME)/gemini.key
+# Runs per case (ADK --num_runs); pass rates come with a 95% Wilson interval.
+NUM_RUNS        ?= 1
 
 export AGENTS_DIR
 export PYTHONPATH := $(CURDIR)$(if $(PYTHONPATH),:$(PYTHONPATH))
@@ -34,6 +36,7 @@ help:
 	@echo "make clean            remove __pycache__ and .ruff_cache"
 	@echo ""
 	@echo "BACKEND=vertex (default, ADC) or BACKEND=gemini (key in GEMINI_KEY_FILE)"
+	@echo "NUM_RUNS=20 runs every case 20 times and reports k of N with a 95% CI"
 	@echo "AGENTS_DIR=$(AGENTS_DIR)"
 
 agents:
@@ -56,16 +59,16 @@ test:
 check: lint test
 
 eval: agents
-	$(EVAL_ENV) python3 scripts/run_evals.py
+	$(EVAL_ENV) python3 scripts/run_evals.py --num-runs $(NUM_RUNS)
 
 eval-researcher: agents
-	$(EVAL_ENV) python3 scripts/run_evals.py researcher
+	$(EVAL_ENV) python3 scripts/run_evals.py researcher --num-runs $(NUM_RUNS)
 
 eval-judge: agents
-	$(EVAL_ENV) python3 scripts/run_evals.py judge
+	$(EVAL_ENV) python3 scripts/run_evals.py judge --num-runs $(NUM_RUNS)
 
 eval-content: agents
-	$(EVAL_ENV) python3 scripts/run_evals.py content_builder
+	$(EVAL_ENV) python3 scripts/run_evals.py content_builder --num-runs $(NUM_RUNS)
 
 clean:
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +

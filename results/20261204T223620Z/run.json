@@ -1,0 +1,20 @@
+{
+  "started_utc": "2026-12-04T22:36:20Z",
+  "num_runs": 20,
+  "agents": [
+    "researcher",
+    "judge",
+    "content_builder"
+  ],
+  "agents_dir": "/home/xbill/multi-agent-loop/codelab-complete/agents",
+  "agents_commit": "4f7cc2c18e64fba659ffb5149f4f12c3113aab75",
+  "agents_dirty": false,
+  "models": {
+    "researcher": "gemini-3-flash-preview",
+    "judge": "gemini-3-flash-preview",
+    "content_builder": "gemini-3-flash-preview"
+  },
+  "backend": "gemini",
+  "google_adk": "2.15.0",
+  "python": "3.14.7"
+}

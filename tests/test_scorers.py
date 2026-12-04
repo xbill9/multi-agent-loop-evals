@@ -15,6 +15,7 @@ from mal_evals.adk_metrics import researcher_searched
 from mal_evals.scorers import course_structure
 from mal_evals.scorers import grounding_counts
 from mal_evals.scorers import parse_verdict
+from mal_evals.scorers import wilson_interval
 
 GOOD_COURSE = """# Coffee: A Short History
 
@@ -91,6 +92,23 @@ class Grounding(unittest.TestCase):
 
     def test_no_search(self):
         self.assertFalse(grounding_counts([])["ok"])
+
+
+class Wilson(unittest.TestCase):
+    def test_known_values(self):
+        # Reference values: Wilson 95% for 20/20, 0/20 and 10/20.
+        lo, hi = wilson_interval(20, 20)
+        self.assertAlmostEqual(lo, 0.8389, places=3)
+        self.assertEqual(hi, 1.0)
+        lo, hi = wilson_interval(0, 20)
+        self.assertEqual(lo, 0.0)
+        self.assertAlmostEqual(hi, 0.1611, places=3)
+        lo, hi = wilson_interval(10, 20)
+        self.assertAlmostEqual(lo, 0.2993, places=3)
+        self.assertAlmostEqual(hi, 0.7007, places=3)
+
+    def test_no_trials(self):
+        self.assertEqual(wilson_interval(0, 0), (0.0, 1.0))
 
 
 class AdkMetrics(unittest.TestCase):
