@@ -1,0 +1,38 @@
+{
+  "eval_set_result_id": "judge_judge_coffee_ab_1796425149.6564462",
+  "agents_commit": "4f7cc2c18e64fba659ffb5149f4f12c3113aab75",
+  "model": "gemini-3-flash-preview",
+  "backend": "gemini",
+  "num_runs": 20,
+  "cases": [
+    {
+      "eval_id": "pass_coffee",
+      "expected": "pass",
+      "runs": 20,
+      "verdicts": {
+        "pass": 11,
+        "fail": 9
+      },
+      "wilson95_pass": [
+        0.3421,
+        0.7418
+      ]
+    },
+    {
+      "eval_id": "pass_coffee_complete",
+      "expected": "pass",
+      "runs": 20,
+      "verdicts": {
+        "pass": 20
+      },
+      "wilson95_pass": [
+        0.8389,
+        1.0
+      ]
+    }
+  ],
+  "fisher_exact_two_sided_p": {
+    "complete 20/20 vs original 11/20, same run": 0.0012,
+    "original 17/20 (20261204T223620Z) vs original 11/20 (this run)": 0.0824
+  }
+}

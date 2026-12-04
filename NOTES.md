@@ -2,6 +2,21 @@
 
 Measured results, newest first.
 
+## 2026-12-04: why `pass_coffee` is the judge's one unstable case
+
+Results in `results/20261204T225900Z-coffee-ab/` (`summary.json`, the evalset used, the log). Same setup as the 20-run entry below. Two cases, 20 runs each, interleaved in one `adk eval`: the original `pass_coffee` fixture, and `pass_coffee_complete`, the same text plus three bullets covering the gaps the judge named when it failed the original: colonial plantation slavery (Brazil abolished slavery in 1888), coffee leaf rust in Ceylon from the 1870s, and the "three waves" of 20th-century coffee.
+
+| Fixture | Judged pass | 95% CI |
+| --- | --- | --- |
+| `pass_coffee` (original) | 11 of 20 | 34% to 74% |
+| `pass_coffee_complete` | 20 of 20 | 84% to 100% |
+
+Fisher's exact test, two-sided: p = 0.0012. With the gaps filled, the judge passes the coffee findings every time.
+
+The original fixture passed 17 of 20 in `20261204T223620Z` and 11 of 20 here (p = 0.082, so the two runs do not differ at the 0.05 level). Pooled: 28 of 40, 55% to 82%. The original `pass_coffee` is a borderline fixture: eight bullets on a 500-year global topic leave out material a coffee history course usually covers, and the judge's instruction ("a strict editor", "sufficient to create a high-quality course") lets it fail them. The other four pass fixtures cover narrower topics and passed 20 of 20 each.
+
+The extra bullets were written for this test and, like the other fixtures, were not fact-checked against sources. The committed evalset still uses the original fixture.
+
 ## 2026-12-04: 20 runs per case, `make eval BACKEND=gemini NUM_RUNS=20`
 
 Results in `results/20261204T223620Z/` (`run.json`, `summary.json`, ADK result files, logs). Setup from `run.json`: agents at `multi-agent-loop` `4f7cc2c`, clean checkout, all three on `gemini-3-flash-preview`, google-adk 2.15.0, Gemini API. Every case ran 20 times, each in its own session (repetition indexes 0 to 19, 360 distinct sessions), 0 errored. 12 min 45 s wall time.
