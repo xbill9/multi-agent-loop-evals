@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-14T01:46:24Z",
+  "num_runs": 20,
+  "agents": [
+    "researcher",
+    "judge",
+    "content_builder"
+  ],
+  "agents_dir": "/home/xbill/multi-agent-loop/codelab-complete/agents",
+  "agents_commit": "4cb85af4838de3d2d67ef8bf88322f97852a6680",
+  "agents_dirty": false,
+  "models": {
+    "content_builder": "gemini-3-flash-preview",
+    "judge": "gemini-3-flash-preview",
+    "researcher": "gemini-3-flash-preview"
+  },
+  "backend": "gemini",
+  "google_adk": "2.16.1",
+  "versions": "google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1",
+  "python": "3.14.7"
+}

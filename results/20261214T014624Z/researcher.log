@@ -1,0 +1,1064 @@
+2026-12-13 20:46:26,885 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:26,885 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:27,004 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:27,004 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:27,004 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:27,004 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:27,005 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:27,005 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:27,130 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:27,130 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:27,138 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:27,138 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:27,140 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:27,141 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:27,142 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:27,142 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:35,410 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:35,411 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:35,411 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:35,411 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:35,411 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:35,413 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:35,413 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:35,990 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:35,991 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:35,991 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:35,992 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:35,992 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:35,993 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:35,993 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:36,932 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:36,933 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:36,933 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:36,934 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:36,934 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:36,935 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:36,935 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:37,141 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:37,143 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:37,143 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:37,143 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:37,143 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:37,144 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:37,145 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:43,622 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:43,624 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:43,624 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:43,624 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:43,624 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:43,625 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:43,625 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:49,212 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:49,213 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:49,214 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:49,214 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:49,214 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:49,215 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:49,215 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:49,356 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:49,358 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:49,358 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:49,358 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:49,358 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:49,359 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:49,359 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:52,280 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:52,282 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:52,282 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:52,282 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:52,282 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:52,283 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:52,283 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:57,361 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:57,362 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:57,362 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:57,362 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:57,362 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:57,363 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:57,363 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:46:57,753 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:46:57,754 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:46:57,754 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:46:57,755 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:46:57,755 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:46:57,756 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:46:57,756 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:00,974 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:00,977 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:00,977 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:00,977 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:00,977 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:00,978 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:00,978 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:01,830 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:01,831 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:01,831 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:01,832 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:01,832 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:01,833 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:01,833 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:06,198 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:06,199 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:06,200 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:06,200 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:06,200 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:06,201 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:06,201 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:08,088 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:08,090 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:08,090 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:08,090 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:08,090 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:08,092 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:08,093 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:11,375 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:11,376 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:11,376 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:11,377 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:11,377 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:11,378 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:11,378 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:11,815 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:11,817 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:11,817 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:11,817 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:11,817 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:11,818 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:11,952 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:15,509 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:15,511 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:15,511 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:15,511 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:15,511 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:15,512 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:15,512 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:16,756 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:16,757 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:16,757 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:16,757 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:16,757 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:16,758 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:16,759 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:18,762 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:18,764 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:18,764 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:18,764 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:18,764 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:18,765 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:18,765 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:23,407 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:23,408 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:23,415 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:23,415 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:23,415 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:23,416 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:23,416 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:24,663 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:24,664 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:24,664 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:24,664 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:24,664 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:24,666 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:24,666 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:25,362 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:25,363 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:25,363 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:25,363 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:25,363 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:25,364 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:25,364 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:29,520 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:29,522 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:29,522 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:29,522 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:29,522 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:29,523 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:29,523 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:29,561 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:29,563 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:29,563 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:29,563 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:29,563 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:29,565 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:29,565 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:33,775 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:33,776 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:33,776 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:33,776 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:33,777 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:33,778 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:33,778 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:35,794 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:35,797 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:35,797 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:35,797 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:35,797 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:35,799 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:35,799 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:37,855 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:37,856 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:37,856 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:37,856 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:37,856 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:37,857 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:37,857 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:37,928 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:37,930 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:37,930 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:37,930 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:37,930 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:37,931 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:37,931 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:43,641 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:43,642 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:43,642 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:43,642 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:43,642 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:43,643 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:43,643 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:43,938 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:43,939 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:43,939 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:43,940 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:43,940 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:43,941 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:43,941 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:45,184 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:45,185 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:45,185 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:45,185 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:45,185 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:45,186 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:45,187 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:50,700 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:50,702 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:50,702 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:50,702 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:50,702 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:50,703 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:50,703 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:51,727 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:51,728 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:51,728 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:51,728 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:51,728 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:51,729 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:51,729 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:52,940 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:52,941 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:52,941 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:52,942 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:52,942 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:52,943 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:52,943 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:56,792 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:56,793 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:56,793 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:56,793 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:56,793 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:56,794 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:56,794 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:57,205 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:57,206 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:57,206 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:57,206 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:57,206 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:57,207 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:57,207 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:47:59,443 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:47:59,446 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:47:59,446 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:47:59,446 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:47:59,446 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:47:59,448 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:47:59,448 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:04,580 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:04,581 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:04,581 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:04,582 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:04,582 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:04,583 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:04,583 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:04,681 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:04,682 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:04,682 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:04,682 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:04,682 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:04,683 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:04,683 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:05,771 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:05,772 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:05,773 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:05,773 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:05,773 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:05,774 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:05,774 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:08,813 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:08,815 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:08,815 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:08,815 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:08,815 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:08,816 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:08,816 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:10,024 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:10,026 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:10,026 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:10,026 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:10,026 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:10,027 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:10,027 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:16,679 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:16,680 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:16,680 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:16,680 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:16,680 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:16,681 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:16,681 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:18,191 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:18,193 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:18,193 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:18,194 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:18,194 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:18,196 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:18,196 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:18,732 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:18,734 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:18,734 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:18,734 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:18,734 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:18,735 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:18,735 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:19,440 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:19,441 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:19,441 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:19,441 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:19,441 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:19,442 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:19,442 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:23,537 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:23,538 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:23,538 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:23,538 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:23,538 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:23,540 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:23,540 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:27,538 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:27,539 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:27,539 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:27,539 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:27,539 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:27,540 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:27,540 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:29,519 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:29,521 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:29,521 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:29,521 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:29,521 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:29,522 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:29,522 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:30,535 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:30,536 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:30,537 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:30,537 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:30,537 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:30,538 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:30,538 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:33,098 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:33,099 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:33,099 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:33,099 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:33,099 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:33,100 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:33,100 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:34,439 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:34,441 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:34,442 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:34,442 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:34,442 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:34,444 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:34,444 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:39,170 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:39,171 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:39,172 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:39,172 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:39,172 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:39,173 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:39,173 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:40,499 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:40,501 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:40,501 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:40,501 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:40,501 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:40,502 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:40,502 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:43,450 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:43,452 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:43,452 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:43,452 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:43,452 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:43,453 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:43,453 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:44,149 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:44,150 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:44,150 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:44,150 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:44,150 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:44,151 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:44,152 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:46,557 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:46,558 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:46,558 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:46,558 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:46,558 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:46,559 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:46,559 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:47,922 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:47,924 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:47,925 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:47,925 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:47,925 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:47,926 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:47,926 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:51,414 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:51,415 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:51,415 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:51,415 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:51,415 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:51,416 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:51,416 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:52,153 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:52,154 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:52,154 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:52,154 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:52,154 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:52,155 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:52,155 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:54,593 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:54,594 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:54,594 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:54,594 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:54,594 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:54,595 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:54,596 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:48:55,437 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:48:55,439 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:48:55,439 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:48:55,439 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:48:55,439 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:48:55,440 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:48:55,440 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:01,157 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:01,158 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:01,158 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:01,159 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:01,159 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:01,160 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:01,160 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:01,601 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:01,602 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:01,602 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:01,602 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:01,602 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:01,603 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:01,603 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:03,579 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:03,580 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:03,581 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:03,581 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:03,581 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:03,582 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:03,582 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:03,809 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:03,811 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:03,811 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:03,811 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:03,811 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:03,812 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:03,812 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:08,879 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:08,880 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:08,880 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:08,881 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:08,881 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:08,882 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:08,882 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:09,474 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:09,475 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:09,476 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:09,476 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:09,476 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:09,477 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:09,477 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:11,136 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:11,137 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:11,137 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:11,138 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:11,138 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:11,139 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:11,139 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:12,665 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:12,666 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:12,666 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:12,666 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:12,666 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:12,667 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:12,667 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:17,752 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:17,753 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:17,753 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:17,754 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:17,754 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:17,755 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:17,755 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:19,022 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:19,024 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:19,024 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:19,024 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:19,024 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:19,025 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:19,025 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:21,825 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:21,827 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:21,827 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:21,827 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:21,827 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:21,828 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:21,828 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:22,711 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:22,713 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:22,713 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:22,713 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:22,713 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:22,714 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:22,714 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:29,263 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:29,264 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:29,264 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:29,264 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:29,264 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:29,265 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:29,266 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:30,183 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:30,184 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:30,184 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:30,184 - INFO - plugin_manager.py:134 - Plugin 'request_intercepter_plugin' registered.
+2026-12-13 20:49:30,184 - INFO - plugin_manager.py:134 - Plugin 'ensure_retry_options' registered.
+2026-12-13 20:49:30,185 - INFO - google_llm.py:282 - Sending out request, model: gemini-3-flash-preview, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:30,186 - INFO - models.py:8444 - AFC is enabled with max remote calls: 10.
+2026-12-13 20:49:30,469 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:30,471 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:30,471 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:33,418 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:33,419 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:33,419 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:40,427 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:40,428 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:40,429 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:40,840 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:40,841 - INFO - runners.py:2298 - Closing runner...
+2026-12-13 20:49:40,841 - INFO - runners.py:2324 - Runner closed.
+2026-12-13 20:49:40,858 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:40,867 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:40,877 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:40,887 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:41,972 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:41,972 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:42,012 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:42,012 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:42,057 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:42,057 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:43,000 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:43,000 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:43,086 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:43,087 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:43,211 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:43,211 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:44,003 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:44,004 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:44,095 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:44,108 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:44,129 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:44,141 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:44,317 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:44,331 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:45,214 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:45,214 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:45,285 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:45,286 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:45,422 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:45,423 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:45,544 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:45,545 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:46,309 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:46,309 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:46,456 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:46,474 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:46,586 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:46,586 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:46,784 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:46,784 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:47,353 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:47,367 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:47,724 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:47,725 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:47,848 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:47,866 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:48,012 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:48,025 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:48,467 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:48,467 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:48,777 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:48,777 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:49,032 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:49,032 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:49,111 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:49,112 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:49,459 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:49,459 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:49,724 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:49,738 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:50,008 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:50,008 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:50,539 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:50,552 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:50,768 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:50,768 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:50,853 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:50,854 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:50,883 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:50,896 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:51,608 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:51,608 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:51,782 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:51,783 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:51,785 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:51,800 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:52,008 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:52,008 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:52,650 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:52,650 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:52,758 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:52,773 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:52,921 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:52,921 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:53,008 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:53,008 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:53,517 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:53,531 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:53,853 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:53,854 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:53,983 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:53,995 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:54,047 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:54,048 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:54,715 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:54,716 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:54,791 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:54,792 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:55,092 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:55,104 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:55,187 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:55,188 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:55,739 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:55,752 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:55,766 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:55,766 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:56,278 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:56,278 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:56,335 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:56,335 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:56,798 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:56,799 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:56,863 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:56,876 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:57,193 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:57,206 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:57,438 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:57,438 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:57,733 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:57,733 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:57,956 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:57,956 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:58,306 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:58,306 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:58,559 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:58,578 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:58,728 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:58,740 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:58,968 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:58,968 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:59,513 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:59,514 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:59,777 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:59,777 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:49:59,900 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:49:59,901 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:00,071 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:00,083 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:00,616 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:00,633 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:00,727 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:00,727 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:01,061 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:01,061 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:01,209 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:01,209 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:01,763 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:01,776 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:01,784 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:01,784 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:02,106 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:02,119 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:02,928 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:02,929 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:02,962 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:02,963 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:02,986 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:02,986 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:03,142 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:03,143 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:03,956 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:03,969 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:03,999 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:04,012 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:04,076 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:04,076 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:04,130 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:04,131 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:05,131 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:05,143 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:05,173 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:05,173 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:05,198 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:05,198 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:05,295 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:05,307 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:06,247 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:06,248 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:06,251 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:06,252 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:06,357 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:06,357 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:06,357 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:06,358 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:07,309 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:07,321 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:07,491 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:07,492 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:07,927 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:07,940 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:07,948 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:07,948 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:08,579 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:08,580 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:08,659 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:08,672 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:09,094 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:09,108 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:09,131 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:09,132 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:09,814 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:09,814 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:09,831 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:09,831 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:10,254 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:10,255 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:10,486 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:10,486 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:10,826 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:10,827 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:11,122 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:11,135 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:11,392 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:11,405 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:11,583 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:11,584 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:12,005 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:12,019 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:12,460 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:12,460 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:12,739 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:12,752 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:12,854 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:12,854 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:13,141 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:13,141 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:13,636 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:13,636 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:13,942 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:13,942 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:14,111 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:14,112 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:14,239 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:14,239 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:14,851 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:14,863 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:15,031 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:15,044 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:15,222 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:15,234 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:15,352 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:15,352 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:16,160 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:16,161 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:16,334 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:16,334 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:16,597 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:16,611 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:16,632 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:16,632 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:17,396 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:17,396 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:17,544 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:17,544 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:17,759 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:17,759 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:17,779 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:17,779 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:18,620 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:18,633 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:18,720 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:18,732 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:18,782 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:18,782 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:18,984 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:18,997 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:19,816 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:19,828 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:19,925 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:19,925 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:20,112 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:20,113 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:20,359 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:20,360 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:20,997 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:20,997 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:21,117 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:21,117 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:21,538 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:21,539 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:21,554 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:21,554 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:22,006 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:22,006 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:22,176 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:22,188 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:22,693 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:22,705 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:22,779 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:22,791 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:23,011 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:23,023 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:23,441 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:23,441 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:24,156 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:24,156 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:24,174 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:24,174 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:24,202 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:24,203 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:24,470 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:24,471 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:25,142 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:25,142 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:25,268 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:25,268 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:25,461 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:25,461 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:25,463 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:25,475 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:26,072 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:26,084 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:26,679 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:26,690 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:26,707 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:26,719 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:26,787 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:26,787 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:27,268 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:27,268 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:27,916 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:27,916 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:27,951 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:27,951 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:28,167 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:28,167 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:28,257 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:28,258 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:28,975 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:28,975 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:29,074 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:29,075 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:29,398 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:29,409 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:29,869 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:29,881 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:30,149 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:30,160 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:30,480 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:30,491 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:30,754 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:30,754 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:31,113 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:31,113 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:31,416 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:31,416 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:31,866 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:31,866 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:32,129 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:32,129 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:32,172 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:32,172 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:32,565 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:32,565 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:32,953 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:32,965 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:33,290 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:33,301 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:33,480 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:33,480 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:33,714 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:33,725 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:34,159 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:34,159 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:34,422 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:34,422 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:34,517 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:34,529 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:35,029 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:35,029 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:35,221 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:35,221 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:35,432 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:35,432 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:35,643 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:35,643 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:36,382 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:36,394 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:36,434 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:36,434 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:36,564 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:36,576 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:36,986 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:36,986 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:37,572 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:37,584 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:37,592 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:37,593 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:37,806 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:37,806 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:38,121 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:38,134 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:38,682 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:38,682 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:38,917 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:38,917 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:38,994 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:38,994 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:39,507 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:39,507 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:39,802 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:39,814 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:39,911 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:39,911 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:40,010 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:40,021 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:40,631 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:40,631 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:41,032 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:41,043 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:41,165 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:41,165 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:41,199 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:41,200 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:41,835 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:41,849 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:42,182 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:42,183 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:42,395 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:42,396 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:42,446 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:42,446 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:42,804 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:42,804 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:43,259 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:43,259 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:43,562 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:43,574 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:43,623 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:43,636 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:43,841 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:43,841 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:44,298 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:44,310 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:44,670 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:44,671 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:44,734 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:44,735 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:44,989 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:45,001 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:45,584 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:45,584 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:46,012 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:46,012 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:46,102 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:46,102 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:46,280 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:46,280 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:46,773 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:46,773 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:47,019 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:47,031 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:47,067 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:47,079 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:47,506 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:47,506 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:47,959 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:47,972 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:48,169 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:48,169 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:48,465 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:48,465 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:48,655 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:48,667 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:49,216 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:49,217 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:49,270 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:49,270 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:49,671 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:49,672 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:49,709 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:49,709 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:50,199 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:50,200 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:50,409 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:50,681 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:50,681 - INFO - google_llm.py:282 - Sending out request, model: gemini-2.5-flash, backend: GoogleLLMVariant.GEMINI_API, stream: False
+2026-12-13 20:50:50,861 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:51,180 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:51,674 - INFO - google_llm.py:392 - Response received from the model.
+2026-12-13 20:50:51,680 - INFO - local_eval_set_results_manager.py:73 - Writing eval result to file: /home/xbill/multi-agent-loop-evals/results/20261214T014624Z/adk/researcher/.adk/eval_history/researcher_researcher_1797213051.680015.evalset_result.json
+Using evaluation criteria: criteria={'researcher_searched': 1.0, 'rubric_based_final_response_quality_v1': BaseCriterion(threshold=0.8, include_intermediate_responses_in_final=False, judge_model_options={'judge_model': 'gemini-2.5-flash', 'num_samples': 3}, rubrics=[{'rubric_id': 'specific_facts', 'rubric_content': {'text_property': 'The response gives specific facts such as names, dates or numbers, not only general statements.'}}, {'rubric_id': 'on_topic', 'rubric_content': {'text_property': 'The response stays on the topic the user asked about.'}}])} custom_metrics={'researcher_searched': CustomMetricConfig(code_config=CodeConfig(name='mal_evals.adk_metrics.researcher_searched'), metric_info=None, description='1.0 when the reply carries Google Search grounding metadata with at least one query.')} user_simulator_config=None live_model_config=None multi_run_config=None parallelism=None
+*********************************************************************
+Eval Run Summary
+Each eval case was run 20 times and judged on all 20 runs.
+researcher:
+  Tests passed: 4
+  Tests failed: 0
+
+  a2a_protocol           PASSED  PPPPPPPPPPPPPPPPPPPP  20/20 (100%)
+    researcher_searched: 1.00 (threshold 1.00, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+    rubric_based_final_response_quality_v1: 1.00 (threshold 0.80, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+
+  history_of_coffee      PASSED  PPPPPPPPPPPPPPPPPPPP  20/20 (100%)
+    researcher_searched: 1.00 (threshold 1.00, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+    rubric_based_final_response_quality_v1: 1.00 (threshold 0.80, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+
+  photosynthesis_stages  PASSED  PPPPPPPPPPPPPPPPPPPP  20/20 (100%)
+    researcher_searched: 1.00 (threshold 1.00, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+    rubric_based_final_response_quality_v1: 1.00 (threshold 0.80, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+
+  tokyo_population_2020  PASSED  PPPPPPPPPPPPPPPPPPPP  20/20 (100%)
+    researcher_searched: 1.00 (threshold 1.00, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])
+    rubric_based_final_response_quality_v1: 1.00 (threshold 0.80, PASSED, runs: [1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00, 1.00])

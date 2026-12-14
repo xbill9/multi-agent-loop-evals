@@ -16,6 +16,7 @@ sys.path.insert(0, str(REPO))
 
 from google.adk.evaluation.eval_config import EvalConfig  # noqa: E402
 from google.adk.evaluation.eval_set import EvalSet  # noqa: E402
+from run_evals import SUITES  # noqa: E402
 
 from mal_evals.scorers import parse_verdict  # noqa: E402
 
@@ -34,10 +35,12 @@ for agent_dir in sorted((REPO / "evals").iterdir()):
             problems.append(f"custom metric {name}: {custom.code_config.name} is not callable")
         if name not in config.criteria:
             problems.append(f"custom metric {name} has no criterion")
-    if not (REPO / "agents" / agent / "__init__.py").is_file():
-        problems.append(f"no shim agents/{agent}/__init__.py")
+    if agent not in SUITES:
+        problems.append("not listed in run_evals.SUITES")
+    elif not (REPO / "agents" / SUITES[agent] / "__init__.py").is_file():
+        problems.append(f"no shim agents/{SUITES[agent]}/__init__.py")
     labels = {}
-    if agent == "judge":
+    if agent.startswith("judge"):
         for case in evalset.eval_cases:
             final = case.conversation[0].final_response
             label = parse_verdict("".join(p.text or "" for p in final.parts)) if final else None

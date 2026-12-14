@@ -2,6 +2,29 @@
 
 Measured results, newest first.
 
+## 2026-12-13: all three agents and the coffee comparison on google-adk 2.16.1, 20 runs per case
+
+Setup from each `run.json`: agents at `multi-agent-loop` `4cb85af`, clean, `gemini-3-flash-preview`; `google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1` (stamped when each run started); Gemini API. 0 runs errored.
+
+`results/20261214T014624Z/` (`make eval BACKEND=gemini NUM_RUNS=20`):
+
+| Agent | Case runs passed | 95% CI | Cases passed every run |
+| --- | --- | --- | --- |
+| researcher | 80 of 80 | 95% to 100% | 4 of 4 |
+| judge | 199 of 200 | 97% to 100% | 9 of 10 |
+| content_builder | 80 of 80 | 95% to 100% | 4 of 4 |
+
+Judge by label: fail-labeled 100 of 100, pass-labeled 99 of 100 (95% to 100%). `pass_coffee` (the replaced fixture) 20 of 20. The one miss is `pass_roman_aqueducts` in run 6 of 20, 19 of 20 (76% to 99%): its feedback asked for social and economic impact, the labour force, the decline after the empire, and water volumes. Researcher: searched in 80 of 80, 341 queries. Content builder: structure ok 80 of 80, 0 doubled markers. The rubric metric scored 1.0 on all 160 researcher and content builder runs.
+
+`results/20261214T015728Z/` (`make eval-coffee-ab BACKEND=gemini NUM_RUNS=20`, new suite `evals/judge_coffee_ab`):
+
+| Coffee findings | Judged pass | 95% CI |
+| --- | --- | --- |
+| `pass_coffee_original` | 15 of 20 | 53% to 89% |
+| `pass_coffee_complete` (now `pass_coffee` in `evals/judge`) | 20 of 20 | 84% to 100% |
+
+Fisher's exact test, two-sided: p = 0.047. On google-adk 2.15.0 the same comparison gave 11 of 20 and 20 of 20 (`results/20261204T225900Z-coffee-ab/`).
+
 ## 2026-12-13: `pass_coffee` fixture replaced, judge 200 of 200
 
 `evals/judge/judge.evalset.json`: `pass_coffee` now carries the three extra bullets from `pass_coffee_complete` (plantation slavery, coffee leaf rust in Ceylon, the "three waves"). The original was a borderline case, judged pass in 28 of 40 runs, so a miss on it said more about the fixture than the judge.

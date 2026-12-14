@@ -21,7 +21,7 @@ EVAL_ENV = GOOGLE_GENAI_USE_VERTEXAI=true GOOGLE_CLOUD_LOCATION=global \
 	GOOGLE_CLOUD_PROJECT="$${GOOGLE_CLOUD_PROJECT:-$$(gcloud config get-value project 2>/dev/null)}"
 endif
 
-.PHONY: all help agents install lint test check eval eval-researcher eval-judge eval-content clean
+.PHONY: all help agents install lint test check eval eval-researcher eval-judge eval-content eval-coffee-ab clean
 
 all: help
 
@@ -33,6 +33,7 @@ help:
 	@echo "make check            lint and test"
 	@echo "make eval             live: all three evalsets, results in results/<timestamp>/"
 	@echo "make eval-researcher  live: researcher only (also eval-judge, eval-content)"
+	@echo "make eval-coffee-ab   live: judge on the coffee findings with and without three topics"
 	@echo "make clean            remove __pycache__ and .ruff_cache"
 	@echo ""
 	@echo "BACKEND=vertex (default, ADC) or BACKEND=gemini (key in GEMINI_KEY_FILE)"
@@ -69,6 +70,9 @@ eval-judge: agents
 
 eval-content: agents
 	$(EVAL_ENV) python3 scripts/run_evals.py content_builder --num-runs $(NUM_RUNS)
+
+eval-coffee-ab: agents
+	$(EVAL_ENV) python3 scripts/run_evals.py judge_coffee_ab --num-runs $(NUM_RUNS)
 
 clean:
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +

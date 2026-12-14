@@ -32,6 +32,10 @@ from mal_evals.scorers import parse_verdict  # noqa: E402
 from mal_evals.scorers import wilson_interval  # noqa: E402
 
 AGENTS = ["researcher", "judge", "content_builder"]
+# Extra suites: evals/<suite>/ run against an agent other than its own name.
+# judge_coffee_ab: the original pass_coffee findings beside the version with the
+# three topics the judge asked for, to measure the effect of those topics alone.
+SUITES = {**{a: a for a in AGENTS}, "judge_coffee_ab": "judge"}
 PASSED = 1  # EvalStatus.PASSED in ADK's result files
 # Reported by ADK on every case; informational, not pass/fail.
 EFFICIENCY = {"tool_call_count_v1", "inference_call_count_v1", "token_usage_v1", "invocation_duration_v1"}
@@ -42,8 +46,14 @@ def text_of(content: dict | None) -> str:
     return "".join(p.get("text") or "" for p in parts if not p.get("thought"))
 
 
-def latest_result(out: Path, agent: str) -> dict:
-    history = out / "adk" / agent / ".adk" / "eval_history"
+def storage(out: Path, suite: str) -> Path:
+    """ADK writes under <storage>/<agent folder>/.adk; extra suites get their own."""
+    return out / "adk" if suite == SUITES[suite] else out / "adk" / suite
+
+
+def latest_result(out: Path, suite: str) -> dict:
+    agent = SUITES[suite]
+    history = storage(out, suite) / agent / ".adk" / "eval_history"
     files = sorted(history.glob("*.evalset_result.json"), key=os.path.getmtime)
     if not files:
         raise FileNotFoundError(f"no ADK result for {agent} under {history}")
@@ -51,8 +61,8 @@ def latest_result(out: Path, agent: str) -> dict:
     return json.loads(data) if isinstance(data, str) else data
 
 
-def labels(agent: str) -> dict[str, str]:
-    evalset = json.loads((REPO / "evals" / agent / f"{agent}.evalset.json").read_text())
+def labels(suite: str) -> dict[str, str]:
+    evalset = json.loads((REPO / "evals" / suite / f"{suite}.evalset.json").read_text())
     out = {}
     for case in evalset["eval_cases"]:
         final = case["conversation"][0].get("final_response")
@@ -60,8 +70,9 @@ def labels(agent: str) -> dict[str, str]:
     return out
 
 
-def summarize_agent(out: Path, agent: str) -> dict:
-    result = latest_result(out, agent)
+def summarize_agent(out: Path, suite: str) -> dict:
+    agent = SUITES[suite]
+    result = latest_result(out, suite)
     cases = []
     ordered = sorted(
         result["eval_case_results"], key=lambda c: (c["eval_id"], c.get("repetition_index") or 0)
@@ -90,7 +101,7 @@ def summarize_agent(out: Path, agent: str) -> dict:
             row["grounding"] = grounding_counts([e.get("grounding_metadata") for e in events])
         cases.append(row)
 
-    want = labels(agent) if agent == "judge" else {}
+    want = labels(suite) if agent == "judge" else {}
     per_case = {}
     for c in cases:
         p = per_case.setdefault(c["eval_id"], {"eval_id": c["eval_id"], "runs": 0, "passed": 0, "errors": 0})
@@ -111,7 +122,7 @@ def summarize_agent(out: Path, agent: str) -> dict:
     runs_passed = sum(c["passed"] for c in cases)
     lo, hi = wilson_interval(runs_passed, runs_total)
     summary = {
-        "agent": agent,
+        "agent": suite,
         "eval_set_result_id": result["eval_set_result_id"],
         "cases": len(per_case),
         "runs_per_case": sorted({p["runs"] for p in per_case.values()}),
@@ -141,21 +152,22 @@ def summarize_agent(out: Path, agent: str) -> dict:
     return summary
 
 
-def run_agent(out: Path, agent: str, num_runs: int) -> int:
-    log = out / f"{agent}.log"
+def run_agent(out: Path, suite: str, num_runs: int) -> int:
+    agent = SUITES[suite]
+    log = out / f"{suite}.log"
     cmd = [
         sys.executable, str(REPO / "scripts" / "adk.py"),
-        "eval", f"agents/{agent}", f"evals/{agent}/{agent}.evalset.json",
-        "--eval_storage_uri", f"file://{out / 'adk'}",
+        "eval", f"agents/{agent}", f"evals/{suite}/{suite}.evalset.json",
+        "--eval_storage_uri", f"file://{storage(out, suite)}",
         "--num_runs", str(num_runs),
     ]
     pythonpath = os.pathsep.join(filter(None, [str(REPO), os.environ.get("PYTHONPATH")]))
     env = {**os.environ, "PYTHONPATH": pythonpath}
-    print(f"running {agent} ...", flush=True)
+    print(f"running {suite} ...", flush=True)
     started = time.monotonic()
     with log.open("w") as f:
         code = subprocess.call(cmd, cwd=REPO, env=env, stdout=f, stderr=subprocess.STDOUT)
-    print(f"  {agent}: exit {code}, {time.monotonic() - started:.0f} s, log {log.relative_to(REPO)}")
+    print(f"  {suite}: exit {code}, {time.monotonic() - started:.0f} s, log {log.relative_to(REPO)}")
     return code
 
 
@@ -174,9 +186,9 @@ def print_table(summaries: list[dict]) -> None:
             f"{s['cases_passed_every_run']} of {s['cases']} cases passed every run, "
             f"{s['case_runs_errored']} runs errored"
         )
-        if s["agent"] == "judge":
+        if SUITES[s["agent"]] == "judge":
             print(f"    verdicts correct {s['verdicts_correct']} of {n}")
-        elif s["agent"] == "content_builder":
+        elif SUITES[s["agent"]] == "content_builder":
             print(f"    structure ok {s['structure_ok']} of {n}, doubled markers {s['doubled_markers']}")
         else:
             print(f"    searched {s['searched']} of {n}, {s['search_queries']} queries")
@@ -193,6 +205,9 @@ def print_table(summaries: list[dict]) -> None:
             )
 
 
+PACKAGES = ["google-adk", "google-genai", "opentelemetry-api"]
+
+
 def provenance(agents: list[str], num_runs: int) -> dict:
     """What a run measured: agent commit, models, ADK version, backend."""
     agents_dir = Path(os.environ.get("AGENTS_DIR", REPO.parent / "multi-agent-loop/codelab-complete/agents"))
@@ -202,7 +217,7 @@ def provenance(agents: list[str], num_runs: int) -> dict:
         return r.stdout.strip()
 
     models = {}
-    for agent in agents:
+    for agent in sorted({SUITES[a] for a in agents}):
         src = (agents_dir / agent / "agent.py").read_text()
         found = [line.split("=", 1)[1].strip().strip("\"'") for line in src.splitlines()
                  if line.startswith("MODEL =")]
@@ -220,6 +235,8 @@ def provenance(agents: list[str], num_runs: int) -> dict:
         "backend": "vertex" if os.environ.get("GOOGLE_GENAI_USE_VERTEXAI", "").lower() == "true"
         else "gemini",
         "google_adk": version("google-adk"),
+        # One line in name==version form, written when the run starts.
+        "versions": ", ".join(f"{p}=={version(p)}" for p in PACKAGES),
         "python": sys.version.split()[0],
     }
 
@@ -228,7 +245,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
     )
-    ap.add_argument("agents", nargs="*", default=AGENTS, choices=AGENTS)
+    ap.add_argument("agents", nargs="*", default=AGENTS, choices=list(SUITES))
     ap.add_argument("--num-runs", type=int, default=1, help="runs per case (ADK --num_runs)")
     ap.add_argument("--out", type=Path, help="results directory (default results/<UTC timestamp>)")
     ap.add_argument("--summarize", type=Path, help="only summarize an existing results directory")
@@ -236,7 +253,7 @@ def main() -> int:
 
     if args.summarize:
         out = args.summarize.resolve()
-        agents = [a for a in args.agents if (out / "adk" / a).exists()]
+        agents = [a for a in args.agents if (storage(out, a) / SUITES[a]).exists()]
     else:
         out = (args.out or REPO / "results" / time.strftime("%Y%m%dT%H%M%SZ", time.gmtime())).resolve()
         out.mkdir(parents=True, exist_ok=True)
