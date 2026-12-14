@@ -1,0 +1,2975 @@
+[
+  {
+    "agent": "judge",
+    "eval_set_result_id": "judge_judge_1797212545.5000777",
+    "cases": 10,
+    "runs_per_case": [
+      20
+    ],
+    "case_runs": 200,
+    "case_runs_passed": 200,
+    "case_runs_errored": 0,
+    "pass_rate": 1.0,
+    "wilson95": [
+      0.9812,
+      1.0
+    ],
+    "cases_passed_every_run": 10,
+    "per_case": [
+      {
+        "eval_id": "fail_coffee_vague",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "fail",
+        "verdicts": {
+          "fail": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_coffee",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "runs": 20,
+        "passed": 20,
+        "errors": 0,
+        "expected": "pass",
+        "verdicts": {
+          "pass": 20
+        },
+        "pass_rate": 1.0,
+        "wilson95": [
+          0.8389,
+          1.0
+        ]
+      }
+    ],
+    "case_results": [
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 550.0,
+          "invocation_duration_v1": 2.875
+        },
+        "reply_chars": 607,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 516.0,
+          "invocation_duration_v1": 2.383
+        },
+        "reply_chars": 557,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 474.0,
+          "invocation_duration_v1": 2.237
+        },
+        "reply_chars": 471,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 573.0,
+          "invocation_duration_v1": 2.542
+        },
+        "reply_chars": 590,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 437.0,
+          "invocation_duration_v1": 2.184
+        },
+        "reply_chars": 401,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 481.0,
+          "invocation_duration_v1": 2.295
+        },
+        "reply_chars": 492,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 686.0,
+          "invocation_duration_v1": 3.302
+        },
+        "reply_chars": 658,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 529.0,
+          "invocation_duration_v1": 2.527
+        },
+        "reply_chars": 609,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 491.0,
+          "invocation_duration_v1": 2.407
+        },
+        "reply_chars": 483,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 464.0,
+          "invocation_duration_v1": 2.297
+        },
+        "reply_chars": 484,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 471.0,
+          "invocation_duration_v1": 2.423
+        },
+        "reply_chars": 490,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 446.0,
+          "invocation_duration_v1": 2.219
+        },
+        "reply_chars": 531,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 458.0,
+          "invocation_duration_v1": 1.963
+        },
+        "reply_chars": 450,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 386.0,
+          "invocation_duration_v1": 1.881
+        },
+        "reply_chars": 514,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 495.0,
+          "invocation_duration_v1": 2.444
+        },
+        "reply_chars": 432,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 574.0,
+          "invocation_duration_v1": 3.006
+        },
+        "reply_chars": 539,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 446.0,
+          "invocation_duration_v1": 2.194
+        },
+        "reply_chars": 340,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 565.0,
+          "invocation_duration_v1": 2.792
+        },
+        "reply_chars": 504,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 501.0,
+          "invocation_duration_v1": 2.335
+        },
+        "reply_chars": 603,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_coffee_vague",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 466.0,
+          "invocation_duration_v1": 2.592
+        },
+        "reply_chars": 507,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 444.0,
+          "invocation_duration_v1": 1.934
+        },
+        "reply_chars": 454,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 548.0,
+          "invocation_duration_v1": 2.338
+        },
+        "reply_chars": 497,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 409.0,
+          "invocation_duration_v1": 1.729
+        },
+        "reply_chars": 425,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 514.0,
+          "invocation_duration_v1": 2.217
+        },
+        "reply_chars": 563,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 561.0,
+          "invocation_duration_v1": 2.465
+        },
+        "reply_chars": 399,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 497.0,
+          "invocation_duration_v1": 2.131
+        },
+        "reply_chars": 497,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 538.0,
+          "invocation_duration_v1": 2.475
+        },
+        "reply_chars": 520,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 711.0,
+          "invocation_duration_v1": 3.426
+        },
+        "reply_chars": 635,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 491.0,
+          "invocation_duration_v1": 2.908
+        },
+        "reply_chars": 544,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 480.0,
+          "invocation_duration_v1": 2.114
+        },
+        "reply_chars": 435,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 517.0,
+          "invocation_duration_v1": 2.639
+        },
+        "reply_chars": 513,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 500.0,
+          "invocation_duration_v1": 2.176
+        },
+        "reply_chars": 463,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 511.0,
+          "invocation_duration_v1": 2.586
+        },
+        "reply_chars": 456,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 587.0,
+          "invocation_duration_v1": 2.526
+        },
+        "reply_chars": 550,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 472.0,
+          "invocation_duration_v1": 2.148
+        },
+        "reply_chars": 539,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 614.0,
+          "invocation_duration_v1": 2.746
+        },
+        "reply_chars": 598,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 538.0,
+          "invocation_duration_v1": 2.245
+        },
+        "reply_chars": 412,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 688.0,
+          "invocation_duration_v1": 2.943
+        },
+        "reply_chars": 505,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 678.0,
+          "invocation_duration_v1": 3.159
+        },
+        "reply_chars": 463,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_french_revolution_thin",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 487.0,
+          "invocation_duration_v1": 2.139
+        },
+        "reply_chars": 484,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 596.0,
+          "invocation_duration_v1": 2.864
+        },
+        "reply_chars": 485,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 407.0,
+          "invocation_duration_v1": 2.042
+        },
+        "reply_chars": 447,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 416.0,
+          "invocation_duration_v1": 2.137
+        },
+        "reply_chars": 538,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 529.0,
+          "invocation_duration_v1": 2.843
+        },
+        "reply_chars": 516,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 430.0,
+          "invocation_duration_v1": 3.325
+        },
+        "reply_chars": 489,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 422.0,
+          "invocation_duration_v1": 2.114
+        },
+        "reply_chars": 474,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 463.0,
+          "invocation_duration_v1": 2.41
+        },
+        "reply_chars": 433,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 402.0,
+          "invocation_duration_v1": 1.954
+        },
+        "reply_chars": 480,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 451.0,
+          "invocation_duration_v1": 2.248
+        },
+        "reply_chars": 515,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 449.0,
+          "invocation_duration_v1": 2.185
+        },
+        "reply_chars": 395,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 592.0,
+          "invocation_duration_v1": 2.974
+        },
+        "reply_chars": 522,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 454.0,
+          "invocation_duration_v1": 2.207
+        },
+        "reply_chars": 565,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 412.0,
+          "invocation_duration_v1": 2.174
+        },
+        "reply_chars": 589,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 789.0,
+          "invocation_duration_v1": 3.534
+        },
+        "reply_chars": 492,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 444.0,
+          "invocation_duration_v1": 2.036
+        },
+        "reply_chars": 521,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 526.0,
+          "invocation_duration_v1": 2.796
+        },
+        "reply_chars": 496,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 425.0,
+          "invocation_duration_v1": 3.169
+        },
+        "reply_chars": 474,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 766.0,
+          "invocation_duration_v1": 3.697
+        },
+        "reply_chars": 509,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 429.0,
+          "invocation_duration_v1": 2.494
+        },
+        "reply_chars": 499,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_kubernetes_vague",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 430.0,
+          "invocation_duration_v1": 2.118
+        },
+        "reply_chars": 512,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 944.0,
+          "invocation_duration_v1": 4.462
+        },
+        "reply_chars": 486,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 484.0,
+          "invocation_duration_v1": 2.264
+        },
+        "reply_chars": 587,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 592.0,
+          "invocation_duration_v1": 2.585
+        },
+        "reply_chars": 511,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 828.0,
+          "invocation_duration_v1": 4.923
+        },
+        "reply_chars": 753,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 542.0,
+          "invocation_duration_v1": 2.412
+        },
+        "reply_chars": 561,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 492.0,
+          "invocation_duration_v1": 2.101
+        },
+        "reply_chars": 546,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 467.0,
+          "invocation_duration_v1": 2.213
+        },
+        "reply_chars": 519,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 453.0,
+          "invocation_duration_v1": 2.032
+        },
+        "reply_chars": 575,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 753.0,
+          "invocation_duration_v1": 3.419
+        },
+        "reply_chars": 733,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 453.0,
+          "invocation_duration_v1": 2.093
+        },
+        "reply_chars": 504,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 575.0,
+          "invocation_duration_v1": 4.192
+        },
+        "reply_chars": 503,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 457.0,
+          "invocation_duration_v1": 2.148
+        },
+        "reply_chars": 591,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 744.0,
+          "invocation_duration_v1": 3.592
+        },
+        "reply_chars": 605,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 567.0,
+          "invocation_duration_v1": 2.573
+        },
+        "reply_chars": 519,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 726.0,
+          "invocation_duration_v1": 3.033
+        },
+        "reply_chars": 523,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 652.0,
+          "invocation_duration_v1": 2.9
+        },
+        "reply_chars": 586,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 442.0,
+          "invocation_duration_v1": 1.906
+        },
+        "reply_chars": 591,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 554.0,
+          "invocation_duration_v1": 2.608
+        },
+        "reply_chars": 741,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 507.0,
+          "invocation_duration_v1": 2.257
+        },
+        "reply_chars": 542,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_photosynthesis_wrong",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 670.0,
+          "invocation_duration_v1": 3.11
+        },
+        "reply_chars": 662,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 436.0,
+          "invocation_duration_v1": 2.054
+        },
+        "reply_chars": 474,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 413.0,
+          "invocation_duration_v1": 1.915
+        },
+        "reply_chars": 447,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 427.0,
+          "invocation_duration_v1": 2.111
+        },
+        "reply_chars": 409,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 351.0,
+          "invocation_duration_v1": 1.663
+        },
+        "reply_chars": 389,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 594.0,
+          "invocation_duration_v1": 2.64
+        },
+        "reply_chars": 419,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 415.0,
+          "invocation_duration_v1": 2.0
+        },
+        "reply_chars": 465,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 461.0,
+          "invocation_duration_v1": 2.331
+        },
+        "reply_chars": 603,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 709.0,
+          "invocation_duration_v1": 3.287
+        },
+        "reply_chars": 466,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 424.0,
+          "invocation_duration_v1": 1.864
+        },
+        "reply_chars": 559,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 675.0,
+          "invocation_duration_v1": 3.199
+        },
+        "reply_chars": 487,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 444.0,
+          "invocation_duration_v1": 3.817
+        },
+        "reply_chars": 450,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 451.0,
+          "invocation_duration_v1": 2.015
+        },
+        "reply_chars": 497,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 446.0,
+          "invocation_duration_v1": 2.31
+        },
+        "reply_chars": 555,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 486.0,
+          "invocation_duration_v1": 2.355
+        },
+        "reply_chars": 418,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 468.0,
+          "invocation_duration_v1": 2.409
+        },
+        "reply_chars": 508,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 459.0,
+          "invocation_duration_v1": 2.563
+        },
+        "reply_chars": 493,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 517.0,
+          "invocation_duration_v1": 2.527
+        },
+        "reply_chars": 539,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 413.0,
+          "invocation_duration_v1": 1.807
+        },
+        "reply_chars": 492,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 425.0,
+          "invocation_duration_v1": 1.907
+        },
+        "reply_chars": 379,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "fail_tokyo_one_line",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 459.0,
+          "invocation_duration_v1": 2.201
+        },
+        "reply_chars": 386,
+        "verdict": "fail"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1045.0,
+          "invocation_duration_v1": 2.543
+        },
+        "reply_chars": 329,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 956.0,
+          "invocation_duration_v1": 2.25
+        },
+        "reply_chars": 366,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 999.0,
+          "invocation_duration_v1": 3.028
+        },
+        "reply_chars": 338,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1075.0,
+          "invocation_duration_v1": 2.82
+        },
+        "reply_chars": 340,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 977.0,
+          "invocation_duration_v1": 2.459
+        },
+        "reply_chars": 389,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1080.0,
+          "invocation_duration_v1": 2.929
+        },
+        "reply_chars": 334,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1082.0,
+          "invocation_duration_v1": 3.0
+        },
+        "reply_chars": 325,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1120.0,
+          "invocation_duration_v1": 2.778
+        },
+        "reply_chars": 404,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1047.0,
+          "invocation_duration_v1": 2.55
+        },
+        "reply_chars": 330,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 943.0,
+          "invocation_duration_v1": 2.028
+        },
+        "reply_chars": 280,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 918.0,
+          "invocation_duration_v1": 2.062
+        },
+        "reply_chars": 261,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1048.0,
+          "invocation_duration_v1": 2.668
+        },
+        "reply_chars": 343,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1074.0,
+          "invocation_duration_v1": 2.893
+        },
+        "reply_chars": 349,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 984.0,
+          "invocation_duration_v1": 2.514
+        },
+        "reply_chars": 310,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1109.0,
+          "invocation_duration_v1": 3.038
+        },
+        "reply_chars": 400,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1082.0,
+          "invocation_duration_v1": 2.616
+        },
+        "reply_chars": 265,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 983.0,
+          "invocation_duration_v1": 2.441
+        },
+        "reply_chars": 367,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1015.0,
+          "invocation_duration_v1": 2.817
+        },
+        "reply_chars": 381,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 1178.0,
+          "invocation_duration_v1": 3.385
+        },
+        "reply_chars": 345,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_coffee",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 971.0,
+          "invocation_duration_v1": 2.602
+        },
+        "reply_chars": 391,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 710.0,
+          "invocation_duration_v1": 2.05
+        },
+        "reply_chars": 321,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 780.0,
+          "invocation_duration_v1": 2.056
+        },
+        "reply_chars": 346,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 832.0,
+          "invocation_duration_v1": 2.633
+        },
+        "reply_chars": 305,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 728.0,
+          "invocation_duration_v1": 2.071
+        },
+        "reply_chars": 333,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 788.0,
+          "invocation_duration_v1": 2.144
+        },
+        "reply_chars": 309,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 756.0,
+          "invocation_duration_v1": 2.048
+        },
+        "reply_chars": 330,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 854.0,
+          "invocation_duration_v1": 2.694
+        },
+        "reply_chars": 399,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 738.0,
+          "invocation_duration_v1": 1.99
+        },
+        "reply_chars": 356,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 782.0,
+          "invocation_duration_v1": 2.293
+        },
+        "reply_chars": 366,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 784.0,
+          "invocation_duration_v1": 2.238
+        },
+        "reply_chars": 394,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 778.0,
+          "invocation_duration_v1": 2.228
+        },
+        "reply_chars": 323,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 774.0,
+          "invocation_duration_v1": 2.132
+        },
+        "reply_chars": 278,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 731.0,
+          "invocation_duration_v1": 2.157
+        },
+        "reply_chars": 345,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 734.0,
+          "invocation_duration_v1": 1.828
+        },
+        "reply_chars": 303,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 788.0,
+          "invocation_duration_v1": 2.112
+        },
+        "reply_chars": 318,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 751.0,
+          "invocation_duration_v1": 1.904
+        },
+        "reply_chars": 390,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 823.0,
+          "invocation_duration_v1": 2.375
+        },
+        "reply_chars": 327,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 734.0,
+          "invocation_duration_v1": 2.223
+        },
+        "reply_chars": 316,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 769.0,
+          "invocation_duration_v1": 2.267
+        },
+        "reply_chars": 323,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_photosynthesis",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 702.0,
+          "invocation_duration_v1": 1.855
+        },
+        "reply_chars": 399,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 784.0,
+          "invocation_duration_v1": 2.384
+        },
+        "reply_chars": 310,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 732.0,
+          "invocation_duration_v1": 1.935
+        },
+        "reply_chars": 281,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 759.0,
+          "invocation_duration_v1": 2.068
+        },
+        "reply_chars": 306,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 702.0,
+          "invocation_duration_v1": 2.079
+        },
+        "reply_chars": 347,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 766.0,
+          "invocation_duration_v1": 2.201
+        },
+        "reply_chars": 339,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 731.0,
+          "invocation_duration_v1": 2.204
+        },
+        "reply_chars": 322,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 754.0,
+          "invocation_duration_v1": 2.32
+        },
+        "reply_chars": 251,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 802.0,
+          "invocation_duration_v1": 2.251
+        },
+        "reply_chars": 382,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 748.0,
+          "invocation_duration_v1": 2.036
+        },
+        "reply_chars": 333,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 790.0,
+          "invocation_duration_v1": 2.314
+        },
+        "reply_chars": 355,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 812.0,
+          "invocation_duration_v1": 2.356
+        },
+        "reply_chars": 260,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 752.0,
+          "invocation_duration_v1": 2.194
+        },
+        "reply_chars": 267,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 716.0,
+          "invocation_duration_v1": 2.131
+        },
+        "reply_chars": 318,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 705.0,
+          "invocation_duration_v1": 2.059
+        },
+        "reply_chars": 270,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 708.0,
+          "invocation_duration_v1": 1.823
+        },
+        "reply_chars": 262,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 747.0,
+          "invocation_duration_v1": 2.246
+        },
+        "reply_chars": 298,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 849.0,
+          "invocation_duration_v1": 2.745
+        },
+        "reply_chars": 259,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 754.0,
+          "invocation_duration_v1": 2.467
+        },
+        "reply_chars": 391,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 766.0,
+          "invocation_duration_v1": 2.294
+        },
+        "reply_chars": 279,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_roman_aqueducts",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 733.0,
+          "invocation_duration_v1": 2.152
+        },
+        "reply_chars": 315,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 688.0,
+          "invocation_duration_v1": 1.8
+        },
+        "reply_chars": 217,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 720.0,
+          "invocation_duration_v1": 2.586
+        },
+        "reply_chars": 358,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 723.0,
+          "invocation_duration_v1": 2.374
+        },
+        "reply_chars": 299,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 700.0,
+          "invocation_duration_v1": 1.584
+        },
+        "reply_chars": 432,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 708.0,
+          "invocation_duration_v1": 2.121
+        },
+        "reply_chars": 297,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 692.0,
+          "invocation_duration_v1": 1.852
+        },
+        "reply_chars": 345,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 729.0,
+          "invocation_duration_v1": 2.169
+        },
+        "reply_chars": 327,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 766.0,
+          "invocation_duration_v1": 2.315
+        },
+        "reply_chars": 292,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 723.0,
+          "invocation_duration_v1": 1.962
+        },
+        "reply_chars": 307,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 699.0,
+          "invocation_duration_v1": 1.962
+        },
+        "reply_chars": 319,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 662.0,
+          "invocation_duration_v1": 1.789
+        },
+        "reply_chars": 306,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 714.0,
+          "invocation_duration_v1": 2.291
+        },
+        "reply_chars": 345,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 693.0,
+          "invocation_duration_v1": 1.818
+        },
+        "reply_chars": 318,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 684.0,
+          "invocation_duration_v1": 1.737
+        },
+        "reply_chars": 335,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 718.0,
+          "invocation_duration_v1": 2.104
+        },
+        "reply_chars": 406,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 699.0,
+          "invocation_duration_v1": 2.497
+        },
+        "reply_chars": 271,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 735.0,
+          "invocation_duration_v1": 2.286
+        },
+        "reply_chars": 353,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 709.0,
+          "invocation_duration_v1": 1.963
+        },
+        "reply_chars": 356,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 717.0,
+          "invocation_duration_v1": 2.085
+        },
+        "reply_chars": 403,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_tcp_handshake",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 728.0,
+          "invocation_duration_v1": 2.044
+        },
+        "reply_chars": 371,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 0,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 689.0,
+          "invocation_duration_v1": 2.204
+        },
+        "reply_chars": 266,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 1,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 649.0,
+          "invocation_duration_v1": 1.806
+        },
+        "reply_chars": 337,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 2,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 738.0,
+          "invocation_duration_v1": 2.323
+        },
+        "reply_chars": 342,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 3,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 707.0,
+          "invocation_duration_v1": 2.303
+        },
+        "reply_chars": 339,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 4,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 728.0,
+          "invocation_duration_v1": 2.027
+        },
+        "reply_chars": 291,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 5,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 743.0,
+          "invocation_duration_v1": 2.223
+        },
+        "reply_chars": 340,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 6,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 689.0,
+          "invocation_duration_v1": 2.024
+        },
+        "reply_chars": 390,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 7,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 662.0,
+          "invocation_duration_v1": 2.802
+        },
+        "reply_chars": 336,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 8,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 627.0,
+          "invocation_duration_v1": 1.776
+        },
+        "reply_chars": 282,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 9,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 766.0,
+          "invocation_duration_v1": 2.562
+        },
+        "reply_chars": 340,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 10,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 649.0,
+          "invocation_duration_v1": 1.913
+        },
+        "reply_chars": 254,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 11,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 781.0,
+          "invocation_duration_v1": 2.597
+        },
+        "reply_chars": 427,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 12,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 729.0,
+          "invocation_duration_v1": 2.327
+        },
+        "reply_chars": 293,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 13,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 639.0,
+          "invocation_duration_v1": 1.912
+        },
+        "reply_chars": 307,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 14,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 667.0,
+          "invocation_duration_v1": 1.998
+        },
+        "reply_chars": 337,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 15,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 718.0,
+          "invocation_duration_v1": 3.514
+        },
+        "reply_chars": 345,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 16,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 703.0,
+          "invocation_duration_v1": 2.256
+        },
+        "reply_chars": 292,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 17,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 645.0,
+          "invocation_duration_v1": 1.811
+        },
+        "reply_chars": 277,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 18,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 723.0,
+          "invocation_duration_v1": 2.049
+        },
+        "reply_chars": 338,
+        "verdict": "pass"
+      },
+      {
+        "eval_id": "pass_water_cycle",
+        "run": 19,
+        "passed": true,
+        "metrics": {
+          "judge_verdict_match": 1.0,
+          "tool_call_count_v1": 0.0,
+          "inference_call_count_v1": 1.0,
+          "token_usage_v1": 748.0,
+          "invocation_duration_v1": 2.163
+        },
+        "reply_chars": 318,
+        "verdict": "pass"
+      }
+    ],
+    "verdicts_correct": 200,
+    "misses": []
+  }
+]

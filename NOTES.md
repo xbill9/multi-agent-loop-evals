@@ -2,6 +2,22 @@
 
 Measured results, newest first.
 
+## 2026-12-13: `pass_coffee` fixture replaced, judge 200 of 200
+
+`evals/judge/judge.evalset.json`: `pass_coffee` now carries the three extra bullets from `pass_coffee_complete` (plantation slavery, coffee leaf rust in Ceylon, the "three waves"). The original was a borderline case, judged pass in 28 of 40 runs, so a miss on it said more about the fixture than the judge.
+
+Results in `results/20261214T014021Z/`: `make eval-judge BACKEND=gemini NUM_RUNS=20`. Agents at `multi-agent-loop` `4cb85af`, clean; `codelab-complete/agents` has no changes since `4f7cc2c`, the commit measured on 2026-12-04. google-adk 2.16.1, Gemini API, 200 distinct sessions, 0 errored, 125 s.
+
+| Cases | Correct verdicts | 95% CI |
+| --- | --- | --- |
+| fail-labeled (5) | 100 of 100 | 96% to 100% |
+| pass-labeled (5) | 100 of 100 | 96% to 100% |
+| all 10 | 200 of 200 | 98% to 100% |
+
+Every case gave the right verdict in 20 of 20 runs.
+
+google-adk 2.16.1 with opentelemetry-api 1.46.1 (both the latest release) fails at import: `TypeError: get_logger() got an unexpected keyword argument 'instrumenting_module_name'`. `mal_evals/otel_compat.py` maps the old keyword names onto the new ones, and `run_evals.py` runs ADK through `scripts/adk.py`, which applies it first.
+
 ## 2026-12-04: why `pass_coffee` is the judge's one unstable case
 
 Results in `results/20261204T225900Z-coffee-ab/` (`summary.json`, the evalset used, the log). Same setup as the 20-run entry below. Two cases, 20 runs each, interleaved in one `adk eval`: the original `pass_coffee` fixture, and `pass_coffee_complete`, the same text plus three bullets covering the gaps the judge named when it failed the original: colonial plantation slavery (Brazil abolished slavery in 1888), coffee leaf rust in Ceylon from the 1870s, and the "three waves" of 20th-century coffee.

@@ -111,6 +111,26 @@ class Wilson(unittest.TestCase):
         self.assertEqual(wilson_interval(0, 0), (0.0, 1.0))
 
 
+class OtelCompat(unittest.TestCase):
+    def test_old_keywords_accepted(self):
+        from opentelemetry import _logs
+
+        from mal_evals import otel_compat
+
+        otel_compat.patch()
+        otel_compat.patch()  # idempotent
+        logger = _logs.get_logger(
+            instrumenting_module_name="gcp.vertex.agent", instrumenting_library_version="0"
+        )
+        self.assertIsNotNone(logger)
+
+    def test_adk_tracing_imports(self):
+        from mal_evals import otel_compat
+
+        otel_compat.patch()
+        import google.adk.telemetry.tracing  # noqa: F401
+
+
 class AdkMetrics(unittest.TestCase):
     metric = EvalMetric(metric_name="m")
 

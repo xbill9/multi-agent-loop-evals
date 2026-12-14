@@ -144,7 +144,8 @@ def summarize_agent(out: Path, agent: str) -> dict:
 def run_agent(out: Path, agent: str, num_runs: int) -> int:
     log = out / f"{agent}.log"
     cmd = [
-        "adk", "eval", f"agents/{agent}", f"evals/{agent}/{agent}.evalset.json",
+        sys.executable, str(REPO / "scripts" / "adk.py"),
+        "eval", f"agents/{agent}", f"evals/{agent}/{agent}.evalset.json",
         "--eval_storage_uri", f"file://{out / 'adk'}",
         "--num_runs", str(num_runs),
     ]
