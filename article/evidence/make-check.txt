@@ -1,0 +1,20 @@
+# make check, 2026-12-14T01:59:00Z
+google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1
+ruff check .
+All checks passed!
+lint OK
+python3 -m compileall -q mal_evals agents scripts tests
+python3 scripts/validate_evalsets.py
+ok    content_builder: 4 cases, metrics ['course_structure_ok', 'rubric_based_final_response_quality_v1']
+ok    judge: 10 cases, metrics ['judge_verdict_match'], labels {'fail': 5, 'pass': 5}
+ok    judge_coffee_ab: 2 cases, metrics ['judge_verdict_match'], labels {'pass': 2}
+ok    researcher: 4 cases, metrics ['researcher_searched', 'rubric_based_final_response_quality_v1']
+python3 -m unittest discover -s tests
+............/home/xbill/multi-agent-loop-evals/mal_evals/otel_compat.py:37: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+  from opentelemetry import _logs
+.......
+----------------------------------------------------------------------
+Ran 19 tests in 0.017s
+
+OK
+test OK

@@ -1,0 +1,116 @@
+# test configs and evalset sizes at commit d777216, 2026-12-14T01:59:38Z
+google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1
+## evals/researcher/test_config.json
+{
+  "criteria": {
+    "researcher_searched": 1.0,
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-2.5-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "specific_facts",
+          "rubric_content": {
+            "text_property": "The response gives specific facts such as names, dates or numbers, not only general statements."
+          }
+        },
+        {
+          "rubric_id": "on_topic",
+          "rubric_content": {
+            "text_property": "The response stays on the topic the user asked about."
+          }
+        }
+      ]
+    }
+  },
+  "custom_metrics": {
+    "researcher_searched": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.researcher_searched"
+      },
+      "description": "1.0 when the reply carries Google Search grounding metadata with at least one query."
+    }
+  }
+}
+## evals/judge/test_config.json
+{
+  "criteria": {
+    "judge_verdict_match": 1.0
+  },
+  "custom_metrics": {
+    "judge_verdict_match": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.judge_verdict_match"
+      },
+      "description": "1.0 when the judge's JSON status equals the labeled status."
+    }
+  }
+}
+## evals/content_builder/test_config.json
+{
+  "criteria": {
+    "course_structure_ok": 1.0,
+    "rubric_based_final_response_quality_v1": {
+      "threshold": 0.8,
+      "judge_model_options": {
+        "judge_model": "gemini-2.5-flash",
+        "num_samples": 3
+      },
+      "rubrics": [
+        {
+          "rubric_id": "uses_findings",
+          "rubric_content": {
+            "text_property": "The course is built from the facts in the research findings and does not contradict them."
+          }
+        },
+        {
+          "rubric_id": "sections_have_content",
+          "rubric_content": {
+            "text_property": "Every ## section has explanatory bullets or paragraphs under it, not just a heading."
+          }
+        },
+        {
+          "rubric_id": "on_topic",
+          "rubric_content": {
+            "text_property": "The course addresses the topic the user asked for."
+          }
+        }
+      ]
+    }
+  },
+  "custom_metrics": {
+    "course_structure_ok": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.course_structure_ok"
+      },
+      "description": "1.0 when the course has exactly one # title, at least 3 ## sections and no doubled heading markers."
+    }
+  }
+}
+## evals/judge_coffee_ab/test_config.json
+{
+  "criteria": {
+    "judge_verdict_match": 1.0
+  },
+  "custom_metrics": {
+    "judge_verdict_match": {
+      "code_config": {
+        "name": "mal_evals.adk_metrics.judge_verdict_match"
+      },
+      "description": "1.0 when the judge's JSON status equals the labeled status."
+    }
+  }
+}
+## pyproject.toml
+5:requires-python = ">=3.11"
+## bullets per pass-labelled judge case
+evals/judge/judge.evalset.json pass_coffee 11 bullets
+evals/judge/judge.evalset.json pass_photosynthesis 7 bullets
+evals/judge/judge.evalset.json pass_tcp_handshake 7 bullets
+evals/judge/judge.evalset.json pass_water_cycle 8 bullets
+evals/judge/judge.evalset.json pass_roman_aqueducts 7 bullets
+evals/judge_coffee_ab/judge_coffee_ab.evalset.json pass_coffee_original 8 bullets
+evals/judge_coffee_ab/judge_coffee_ab.evalset.json pass_coffee_complete 11 bullets

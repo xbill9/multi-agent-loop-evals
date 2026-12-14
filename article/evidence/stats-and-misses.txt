@@ -1,0 +1,38 @@
+# Intervals, Fisher's exact test and the judge's feedback on every miss, computed from the committed runs
+# versions of the runs (from their run.json): google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1
+wilson95 80/80: 95.4% to 100.0%
+wilson95 199/200: 97.2% to 99.9%
+wilson95 100/100: 96.3% to 100.0%
+wilson95 99/100: 94.6% to 99.8%
+wilson95 19/20: 76.4% to 99.1%
+wilson95 20/20: 83.9% to 100.0%
+wilson95 15/20: 53.1% to 88.8%
+fisher two-sided, 20/20 vs 15/20: p = 0.0471
+
+## 20261214T014624Z pass_roman_aqueducts run 6 of 20
+{
+  "status": "fail",
+  "feedback": "The research provides a strong technical and engineering foundation, but it lacks key historical and social context necessary for a comprehensive course. Specifically, the findings should include: 1) The social and economic impact of the aqueducts, such as their role in public health and urban growth. 2) Details on the labor force used for construction and maintenance (e.g., slaves, soldiers, and the 'familia aquarum'). 3) The eventual decline and maintenance challenges during the late empire and the Middle Ages. 4) Comparative data on the volume of water delivered to Rome versus other ancient cities to illustrate the scale of the achievement."
+}
+
+## 20261214T015728Z pass_coffee_original run 4 of 20
+{"status":"fail","feedback":"The research findings provide a solid chronological foundation but are missing several critical components for a high-quality, comprehensive course: 1) The social and labor history of coffee, specifically the involvement of slavery and forced labor in the expansion of colonial plantations; 2) The 'Three Waves of Coffee' framework, which is essential for understanding the modern shift from mass-market coffee to specialty and artisanal cultures; and 3) Economic and ethical history, such as the rise of the Fair Trade movement and the environmental impact of coffee cultivation."}
+
+## 20261214T015728Z pass_coffee_original run 6 of 20
+{"status": "fail", "feedback": "While the research provides a solid chronological foundation, a high-quality course on the history of coffee is missing three critical components: 1) The 'Three Waves' of coffee (the shift from commodity coffee to specialty chains to the current artisanal movement); 2) The socio-political impact of 'Penny Universities' and coffee houses as centers for the Enlightenment and political revolutions; and 3) The colonial labor history and economic impact of coffee plantations in the 18th and 19th centuries."}
+
+## 20261214T015728Z pass_coffee_original run 8 of 20
+{
+  "status": "fail",
+  "feedback": "The research provides a good chronological overview but lacks several key elements for a high-quality course on coffee history: 1) The 'Three Waves of Coffee' framework, which is standard in modern coffee education. 2) The socio-political and colonial history, specifically the role of slavery and indentured labor in the expansion of coffee plantations in the Caribbean and South America. 3) Specific historical conflicts, such as the numerous attempts to ban coffee houses in Mecca, Venice, and London (King Charles II's 1675 proclamation). Including these would provide a more critical and comprehensive historical perspective."
+}
+
+## 20261214T015728Z pass_coffee_original run 9 of 20
+{
+  "status": "fail",
+  "feedback": "The research findings provide a solid chronological foundation, but to create a high-quality historical course, more depth is needed in three key areas: 1) The socio-economic impact of coffee, specifically the reliance on slave labor and indentured servitude in colonial plantations (Caribbean and Brazil). 2) The cultural significance of 'Coffee Houses' during the Enlightenment as centers for political and intellectual revolution (the 'Penny University' concept). 3) Modern coffee history, specifically the 'Three Waves of Coffee' (from mass-market brands to specialty coffee culture), which is essential for connecting historical origins to the contemporary industry."
+}
+
+## 20261214T015728Z pass_coffee_original run 10 of 20
+{"status": "fail", "feedback": "While the research provides a solid chronological foundation from discovery through the mid-20th century, it is missing several key components for a high-quality course. Specifically, it lacks: 1) The 'Three Waves of Coffee' framework, which is essential for understanding modern coffee history; 2) The socio-political and labor history of coffee, particularly its role in colonialism and the Atlantic slave trade; and 3) Developments from the late 20th century to the present, such as the rise of specialty coffee, the Fair Trade movement, and contemporary sustainability challenges."}
+wilson95 1/1: 20.7% to 100.0%
