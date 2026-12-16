@@ -1,0 +1,15 @@
+Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval
+
+Evalsets for the researcher, judge and content builder of Google's multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate.
+
+What is in it:
+
+- 🟢 Judge: 199 of 200 correct verdicts (97.2% to 99.9%); 100 of 100 on fail-labelled findings, 99 of 100 on pass-labelled ones
+- 🟢 Researcher: 80 of 80 runs searched, 341 search queries, all read from grounding metadata
+- 🟢 Content builder: 80 of 80 runs with one title, 3 or more sections and 0 doubled heading markers
+- 🟢 Coffee findings with three more topics: judged pass in 20 of 20 runs against 15 of 20 for the original (Fisher's exact test, p = 0.0471)
+
+dev.to (Google Developer Experts): https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid
+Medium: https://xbill999.medium.com/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-c43a2fdde8a7
+Substack: https://xbill9.substack.com/p/twenty-runs-per-case-evaluating-the
+GitHub: https://github.com/xbill9/multi-agent-loop-evals

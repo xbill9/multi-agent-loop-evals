@@ -1,5 +1,5 @@
 devto-gde = https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid
-medium = PENDING
-substack = PENDING
-linkedin-article = PENDING
+medium = https://xbill999.medium.com/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-c43a2fdde8a7
+substack = https://xbill9.substack.com/p/twenty-runs-per-case-evaluating-the
+linkedin-article = https://www.linkedin.com/pulse/twenty-runs-per-case-evaluating-agents-adk-research-loop-mclean-tjjhc/
 repo = https://github.com/xbill9/multi-agent-loop-evals
