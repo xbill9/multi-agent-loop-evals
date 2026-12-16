@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.14" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval</title>
+  <meta name="description" content="Evalsets for the researcher, judge and content builder of Google&#x27;s multi-agent codelab, run 20 times per case on google-adk 2.16.1, with every count computed in code and a 95% range on every pass rate." />
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
+  <style>
+    body{font-family:-apple-system,'Segoe UI',Roboto,'Liberation Sans',Arial,sans-serif;
+         font-size:18px;line-height:1.58;max-width:42em;color:#242424;}
+    h1,h2,h3,h4{font-weight:700;line-height:1.25;margin-top:1.8em;}
+    h4{font-size:1.25em;}
+    img{max-width:100%;height:auto;display:block;margin:1.6em 0;}
+    pre{background:#f7f7f7;border:1px solid #e6e6e6;border-radius:4px;
+        padding:12px 14px;overflow-x:auto;font-size:14px;line-height:1.45;}
+    code{font-family:'Liberation Mono',Menlo,Consolas,monospace;}
+    :not(pre)>code{background:#f2f2f2;padding:1px 5px;border-radius:3px;font-size:.9em;}
+    blockquote{border-left:3px solid #ddd;margin-left:0;padding-left:1em;color:#555;}
+    hr{border:0;border-top:1px solid #e6e6e6;margin:2.4em 0;}
+  </style>
+</head>
+<body>
+<p>This article provides a step by step guide to evaluating the three
+worker agents of Google's multi-agent codelab with
+<code>adk eval</code>. A researcher searches the web, a judge decides
+whether the research is good enough, and a content builder writes the
+course. Each agent gets an evalset, every count and verdict is computed
+in code, and every case runs 20 times.</p>
+<figure><img src="https://raw.githubusercontent.com/xbill9/multi-agent-loop-evals/main/article/medium/img/devto-cover.af0edfe9.jpg" alt="Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval" /></figure>
+<p><a
+href="https://github.com/xbill9/multi-agent-loop-evals">https://github.com/xbill9/multi-agent-loop-evals</a></p>
+<p><strong>Twenty runs per case show which test cases are steady and
+which sit on the line.</strong> On google-adk 2.16.1 the researcher
+passed 80 of 80 runs, the content builder 80 of 80, and the judge gave
+the right verdict in 199 of 200. A pass-labelled set of coffee findings,
+judged pass in 15 of 20 runs, went to 20 of 20 once it covered the three
+topics the judge kept asking for.</p>
+<hr />
+<h4 id="what-is-being-evaluated">What Is Being Evaluated?</h4>
+<p>The agents come from <a
+href="https://github.com/xbill9/multi-agent-loop">multi-agent-loop</a>,
+the ADK 2.0 version of Google's "Building a Multi-Agent System" codelab.
+All three run <code>gemini-3-flash-preview</code>.</p>
+<p><img src="https://raw.githubusercontent.com/xbill9/multi-agent-loop-evals/main/article/medium/img/devto-adk-evals-twenty-runs-table-1.png"
+alt="Table: Agent, What it does, Checked in code, Checked by a model" /></p>
+<p>The judge is the agent whose answer can be wrong in a way code can
+see, so its evalset carries labels: 5 sets of findings that should fail
+and 5 that should pass.</p>
+<hr />
+<h4 id="at-this-point-you-should-have">At This Point You Should
+Have…</h4>
+<ul>
+<li>Python 3.11 or newer with pip</li>
+<li>A Gemini API key, or a Google Cloud project with Vertex AI and
+application default credentials</li>
+<li><code>git</code> and <code>make</code></li>
+</ul>
+<hr />
+<h4 id="step-1--install-clone-and-check-offline">Step 1 — Install, Clone
+and Check Offline</h4>
+<pre class="bash"><code>git clone https://github.com/xbill9/multi-agent-loop-evals
+cd multi-agent-loop-evals
+make install     # google-adk[eval] and a2a-sdk[http-server] into the active python3
+make agents      # clones multi-agent-loop next to this repo
+make check
+ruff check .
+All checks passed!
+lint OK
+python3 -m compileall -q mal_evals agents scripts tests
+python3 scripts/validate_evalsets.py
+ok    content_builder: 4 cases, metrics [&#39;course_structure_ok&#39;, &#39;rubric_based_final_response_quality_v1&#39;]
+ok    judge: 10 cases, metrics [&#39;judge_verdict_match&#39;], labels {&#39;fail&#39;: 5, &#39;pass&#39;: 5}
+ok    judge_coffee_ab: 2 cases, metrics [&#39;judge_verdict_match&#39;], labels {&#39;pass&#39;: 2}
+ok    researcher: 4 cases, metrics [&#39;researcher_searched&#39;, &#39;rubric_based_final_response_quality_v1&#39;]
+python3 -m unittest discover -s tests
+...................
+----------------------------------------------------------------------
+Ran 19 tests in 0.017s
+ 
+OK
+test OK</code></pre>
+<p><code>make check</code> calls no model. It parses every evalset and
+config with ADK's own <code>EvalSet</code> and <code>EvalConfig</code>
+classes, so a misspelt field fails here and never costs a live run.</p>
+<hr />
+<h4 id="step-2--load-the-real-agents-through-a-two-line-shim">Step 2 —
+Load the Real Agents Through a Two-Line Shim</h4>
+<p><code>adk eval</code> imports an agent folder's
+<code>__init__.py</code> as the module <code>agent</code> and looks for
+<code>root_agent</code> on it. The codelab's <code>__init__.py</code>
+files set up the environment and leave <code>agent.py</code> unimported,
+so each folder under <code>agents/</code> here is a shim:</p>
+<pre class="python"><code>&quot;&quot;&quot;Shim: `adk eval` runs the real judge from the multi-agent-loop checkout.&quot;&quot;&quot;
+ 
+from mal_evals import load_root_agent
+ 
+root_agent = load_root_agent(&quot;judge&quot;)</code></pre>
+<p><code>load_root_agent</code> imports <code>agent.py</code> from
+<code>$AGENTS_DIR</code> by path. The eval runs the codelab's file as it
+is, and the eval repo holds no copy of it. ADK's result files go to
+<code>results/&lt;run&gt;/adk/</code> through
+<code>--eval_storage_uri</code>, which keeps the codelab checkout clean;
+every run records <code>"agents_dirty": false</code>.</p>
+<hr />
+<h4 id="step-3--label-the-judges-cases-in-the-evalset">Step 3 — Label
+the Judge's Cases in the Evalset</h4>
+<p>Each case is one user message and the expected reply. For the judge,
+the expected reply is the verdict:</p>
+<pre class="json"><code>{
+  &quot;eval_id&quot;: &quot;fail_tokyo_one_line&quot;,
+  &quot;conversation&quot;: [{
+    &quot;user_content&quot;: {&quot;role&quot;: &quot;user&quot;, &quot;parts&quot;: [{&quot;text&quot;:
+      &quot;Create a course about Tokyo population in 2020.\n\nresearch_findings:\nTokyo is a city.&quot;}]},
+    &quot;final_response&quot;: {&quot;role&quot;: &quot;model&quot;, &quot;parts&quot;: [{&quot;text&quot;:
+      &quot;{\&quot;status\&quot;: \&quot;fail\&quot;, \&quot;feedback\&quot;: \&quot;\&quot;}&quot;}]}
+  }]
+}</code></pre>
+<p>The fail-labelled cases are vague, one line long or wrong. The
+pass-labelled cases are 7 to 11 dated, specific bullets with sources, on
+coffee, photosynthesis, the TCP handshake, the water cycle and Roman
+aqueducts.</p>
+<hr />
+<h4 id="step-4--count-in-code-grade-rubrics-with-a-model">Step 4 — Count
+in Code, Grade Rubrics With a Model</h4>
+<p>A metric that a few lines of Python can compute is a custom metric.
+The judge's is the whole check:</p>
+<pre class="python"><code>def judge_verdict_match(eval_metric, actual_invocations, expected_invocations,
+                        conversation_scenario=None) -&gt; EvaluationResult:
+    &quot;&quot;&quot;1.0 when the judge&#39;s status equals the labeled status in the evalset.&quot;&quot;&quot;
+    scores = []
+    for i, inv in enumerate(actual_invocations):
+        want = parse_verdict(response_text(expected_invocations[i])) if expected_invocations else None
+        got = parse_verdict(response_text(inv))
+        scores.append(1.0 if want is not None and got == want else 0.0)
+    return _result(actual_invocations, expected_invocations, scores)</code></pre>
+<p><code>test_config.json</code> names it under
+<code>custom_metrics</code> and gives it a threshold under
+<code>criteria</code>:</p>
+<pre class="json"><code>{
+  &quot;criteria&quot;: {&quot;judge_verdict_match&quot;: 1.0},
+  &quot;custom_metrics&quot;: {
+    &quot;judge_verdict_match&quot;: {
+      &quot;code_config&quot;: {&quot;name&quot;: &quot;mal_evals.adk_metrics.judge_verdict_match&quot;}
+    }
+  }
+}</code></pre>
+<p>Quality that needs reading goes to ADK's
+<code>rubric_based_final_response_quality_v1</code>, with
+<code>gemini-2.5-flash</code> grading 3 samples against plain-language
+rubrics such as "Every ## section has explanatory bullets or paragraphs
+under it". The model grades the rubric; the counts, the verdict match
+and the pass rate all come from <code>mal_evals/scorers.py</code>, which
+has its own unit tests.</p>
+<hr />
+<h4 id="step-5--read-google-search-from-the-grounding-metadata">Step 5 —
+Read Google Search From the Grounding Metadata</h4>
+<p>The researcher's <code>google_search</code> is a tool Gemini runs on
+the model side, so no <code>function_call</code> event reaches ADK.
+ADK's <code>tool_call_count_v1</code> reads 0.0 on every researcher run,
+and a tool-trajectory metric expecting a <code>google_search</code> call
+cannot pass.</p>
+<p>The search shows up in the grounding metadata ADK keeps on each
+event:</p>
+<pre class="python"><code>def grounding_counts(grounding_metadatas: list[dict]) -&gt; dict:
+    queries = 0
+    chunks = 0
+    for gm in grounding_metadatas:
+        if not gm:
+            continue
+        queries += len(gm.get(&quot;web_search_queries&quot;) or [])
+        chunks += len(gm.get(&quot;grounding_chunks&quot;) or [])
+    return {&quot;search_queries&quot;: queries, &quot;sources&quot;: chunks, &quot;ok&quot;: queries &gt; 0}</code></pre>
+<p><code>researcher_searched</code> passes a run with at least one query
+in <code>web_search_queries</code>.</p>
+<hr />
+<h4 id="step-6--run-every-case-twenty-times">Step 6 — Run Every Case
+Twenty Times</h4>
+<p><code>NUM_RUNS</code> passes through to ADK's
+<code>--num_runs</code>. Each run is its own session, and the summary is
+computed from ADK's result files:</p>
+<pre class="bash"><code>make eval BACKEND=gemini NUM_RUNS=20
+researcher: 80 of 80 case runs passed (100%, 95% CI 95% to 100%), 4 of 4 cases passed every run, 0 runs errored
+    searched 80 of 80, 341 queries
+judge: 199 of 200 case runs passed (100%, 95% CI 97% to 100%), 9 of 10 cases passed every run, 0 runs errored
+    verdicts correct 199 of 200
+    fail_coffee_vague              20 of 20 CI  84% to 100%  expected fail, got fail 20
+    fail_french_revolution_thin    20 of 20 CI  84% to 100%  expected fail, got fail 20
+    fail_kubernetes_vague          20 of 20 CI  84% to 100%  expected fail, got fail 20
+    fail_photosynthesis_wrong      20 of 20 CI  84% to 100%  expected fail, got fail 20
+    fail_tokyo_one_line            20 of 20 CI  84% to 100%  expected fail, got fail 20
+    pass_coffee                    20 of 20 CI  84% to 100%  expected pass, got pass 20
+    pass_photosynthesis            20 of 20 CI  84% to 100%  expected pass, got pass 20
+    pass_roman_aqueducts           19 of 20 CI  76% to  99%  expected pass, got fail 1, pass 19
+    pass_tcp_handshake             20 of 20 CI  84% to 100%  expected pass, got pass 20
+    pass_water_cycle               20 of 20 CI  84% to 100%  expected pass, got pass 20
+content_builder: 80 of 80 case runs passed (100%, 95% CI 95% to 100%), 4 of 4 cases passed every run, 0 runs errored
+    structure ok 80 of 80, doubled markers 0</code></pre>
+<p>The judge rejected all 100 runs of the fail-labelled findings and
+passed 99 of 100 runs of the pass-labelled ones.</p>
+<p><code>run.json</code> beside each result records what was measured,
+written when the run starts:</p>
+<pre class="json"><code>{
+  &quot;agents_commit&quot;: &quot;4cb85af4838de3d2d67ef8bf88322f97852a6680&quot;,
+  &quot;agents_dirty&quot;: false,
+  &quot;models&quot;: {&quot;content_builder&quot;: &quot;gemini-3-flash-preview&quot;, &quot;judge&quot;: &quot;gemini-3-flash-preview&quot;, &quot;researcher&quot;: &quot;gemini-3-flash-preview&quot;},
+  &quot;backend&quot;: &quot;gemini&quot;,
+  &quot;versions&quot;: &quot;google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1&quot;
+}</code></pre>
+<hr />
+<h4 id="step-7--put-a-range-on-every-pass-rate">Step 7 — Put a Range on
+Every Pass Rate</h4>
+<p>Each rate in the output carries a 95% Wilson score interval, the
+range of true pass rates that fits the observed count:</p>
+<pre class="python"><code>def wilson_interval(k: int, n: int, z: float = 1.959964) -&gt; tuple[float, float]:
+    if n &lt;= 0:
+        return (0.0, 1.0)
+    p = k / n
+    denom = 1 + z * z / n
+    centre = (p + z * z / (2 * n)) / denom
+    half = z * ((p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5) / denom
+    return (max(0.0, centre - half), min(1.0, centre + half))</code></pre>
+<p>One pass in one run leaves the range at 20.7% to 100.0%. Twenty
+passes in twenty runs narrow it to 83.9% to 100.0%, and 199 of 200 to
+97.2% to 99.9%. The unit test pins three reference values: 20 of 20, 0
+of 20 and 10 of 20.</p>
+<hr />
+<h4 id="step-8--find-the-borderline-case">Step 8 — Find the Borderline
+Case</h4>
+<p>The coffee findings in <code>evals/judge_coffee_ab/</code> come in
+two versions, both labelled pass. <code>pass_coffee_original</code> has
+eight bullets: origins in Ethiopia and Yemen, coffee houses, the spread
+to Java, Martinique and Brazil, processing, instant coffee and espresso.
+<code>pass_coffee_complete</code> adds three bullets: colonial
+plantation labour and slavery, coffee leaf rust in Ceylon, and the
+"three waves" of 20th-century coffee.</p>
+<pre class="bash"><code>make eval-coffee-ab BACKEND=gemini NUM_RUNS=20
+judge_coffee_ab: 35 of 40 case runs passed (88%, 95% CI 74% to 95%), 1 of 2 cases passed every run, 0 runs errored
+    verdicts correct 35 of 40
+    pass_coffee_complete           20 of 20 CI  84% to 100%  expected pass, got pass 20
+    pass_coffee_original           15 of 20 CI  53% to  89%  expected pass, got fail 5, pass 15</code></pre>
+<p>All 5 fail verdicts on the original asked for the "Three Waves" and
+for colonial labour, and 4 of them named slavery. Fisher's exact test on
+20 of 20 against 15 of 20 gives p = 0.0471. The judge's instruction asks
+for findings "sufficient to create a high-quality course", and eight
+bullets on several centuries of world history meet that bar in some runs
+and miss it in others.</p>
+<p>The judge evalset uses the complete version as
+<code>pass_coffee</code>, which passed 20 of 20 in Step 6. The original
+stays in <code>judge_coffee_ab</code> as a known borderline input.</p>
+<hr />
+<h4 id="step-9--read-the-one-remaining-miss">Step 9 — Read the One
+Remaining Miss</h4>
+<p><code>pass_roman_aqueducts</code> was judged fail in run 6 of 20:</p>
+<pre class="plaintext"><code>&quot;The research provides a strong technical and engineering foundation, but it lacks key historical and social context necessary for a comprehensive course. Specifically, the findings should include: 1) The social and economic impact of the aqueducts, such as their role in public health and urban growth. 2) Details on the labor force used for construction and maintenance (e.g., slaves, soldiers, and the &#39;familia aquarum&#39;). 3) The eventual decline and maintenance challenges during the late empire and the Middle Ages. 4) Comparative data on the volume of water delivered to Rome versus other ancient cities to illustrate the scale of the achievement.&quot;</code></pre>
+<p>It is the same request the coffee case drew: social history and
+labour on top of an engineering account. At 19 of 20 the range is 76.4%
+to 99.1%, so one miss in twenty does not yet say whether this case sits
+on the line too. More runs of that one case would tell.</p>
+<hr />
+<h4
+id="mag_right-tip-google-adk-2161-needs-a-patch-for-opentelemetry-api-1461">🔎
+Tip: google-adk 2.16.1 Needs a Patch for opentelemetry-api 1.46.1</h4>
+<p>With both at their latest release, ADK fails on import:</p>
+<pre class="plaintext"><code>$ python3 -c &quot;import google.adk.telemetry.tracing&quot;
+        schema_url=Schemas.V1_36_0.value,
+    )
+TypeError: get_logger() got an unexpected keyword argument &#39;instrumenting_module_name&#39;</code></pre>
+<p>In opentelemetry-api 1.46.1, <code>get_logger</code> takes
+<code>name</code> where ADK passes
+<code>instrumenting_module_name</code>.
+<code>mal_evals/otel_compat.py</code> maps the old keywords to the new
+ones, and <code>scripts/adk.py</code> applies it before ADK's CLI
+loads:</p>
+<pre class="plaintext"><code>$ python3 scripts/adk.py --version
+adk, version 2.16.1</code></pre>
+<p>The patch checks the signature first and does nothing once ADK passes
+<code>name=</code>.</p>
+<hr />
+<h4
+id="mag_right-tip-stamp-each-run-with-its-versions-when-it-starts">🔎
+Tip: Stamp Each Run With Its Versions When It Starts</h4>
+<p>A result is only comparable to another taken on the same packages.
+<code>run.json</code> writes <code>google-adk</code>,
+<code>google-genai</code> and <code>opentelemetry-api</code> as
+<code>name==version</code>, together with the codelab's commit and
+whether its checkout had changes, before the first case runs.</p>
+<hr />
+<h4 id="compare-and-contrast">Compare and Contrast</h4>
+<p><img src="https://raw.githubusercontent.com/xbill9/multi-agent-loop-evals/main/article/medium/img/devto-adk-evals-twenty-runs-table-2.png"
+alt="Table: One run per case, Twenty runs per case" /></p>
+<hr />
+<h4 id="so-which-one">So, Which One?</h4>
+<p>Twenty runs per case for any judgement an agent makes. The judge
+suite's 200 runs are one model call each, and they show a borderline
+test case as 15 of 20, where any single run reports a plain pass or
+fail. One run per case is enough while writing an evalset, to check that
+the cases parse and the metrics score.</p>
+<hr />
+<h4 id="summary">Summary</h4>
+<p>The goal of this article was to evaluate the researcher, judge and
+content builder of an ADK research loop with numbers that hold up from
+one run to the next. The key to the solution was computing every count
+in code, running every case 20 times, and reporting each pass rate with
+its 95% range. The results on google-adk 2.16.1 were:</p>
+<ul>
+<li>🟢 Judge: 199 of 200 correct verdicts (97.2% to 99.9%); 100 of 100
+on fail-labelled findings, 99 of 100 on pass-labelled ones</li>
+<li>🟢 Researcher: 80 of 80 runs searched, 341 search queries, all read
+from grounding metadata</li>
+<li>🟢 Content builder: 80 of 80 runs with one title, 3 or more sections
+and 0 doubled heading markers</li>
+<li>🟢 Coffee findings with three more topics: judged pass in 20 of 20
+runs against 15 of 20 for the original (Fisher's exact test, p =
+0.0471)</li>
+<li>⚠️ <code>pass_roman_aqueducts</code>: 19 of 20, with feedback asking
+for the same kind of social history</li>
+<li>⚠️ The rubric metric scored 1.0 on all 160 researcher and content
+builder runs, and neither evalset has a case built to fail, so those two
+suites show the agents meet the checks without showing the rubric marks
+a bad answer down</li>
+<li>❌ google-adk 2.16.1 with opentelemetry-api 1.46.1 fails on import
+without <code>mal_evals/otel_compat.py</code></li>
+</ul>
+<p>The runs used one workstation (Python 3.14.7), the Gemini API,
+<code>gemini-3-flash-preview</code> for all three agents and
+<code>gemini-2.5-flash</code> for the rubric grading, with the codelab
+at commit <code>4cb85af</code>. Each suite ran once with 20 runs per
+case. The test findings were written for these evalsets and were not
+fact-checked against their listed sources; they test the judge on
+detailed findings against vague or wrong ones, and leave factual
+accuracy out.</p>
+<p>The strategy for evaluating a multi-agent ADK research loop was
+validated with an incremental step by step approach.</p>
+<hr />
+<h4 id="references">References</h4>
+<ul>
+<li>Evals repository: <a
+href="https://github.com/xbill9/multi-agent-loop-evals">https://github.com/xbill9/multi-agent-loop-evals</a></li>
+<li>Agents under test: <a
+href="https://github.com/xbill9/multi-agent-loop">https://github.com/xbill9/multi-agent-loop</a></li>
+<li>Agent Development Kit: <a
+href="https://github.com/google/adk-python">https://github.com/google/adk-python</a></li>
+<li>ADK evaluation docs: <a
+href="https://google.github.io/adk-docs/evaluate/">https://google.github.io/adk-docs/evaluate/</a></li>
+<li>Wilson score interval: <a
+href="https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Wilson_score_interval">https://en.wikipedia.org/wiki/Binomial_proportion_confidence_interval#Wilson_score_interval</a></li>
+</ul>
+</body>
+</html>
