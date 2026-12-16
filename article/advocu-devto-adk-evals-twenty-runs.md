@@ -34,3 +34,5 @@ draft id: 6b22b0334f9e1ded741c0b05
 The draft is in app.advocu.com -> My activities -> Drafts. The API has no
 image field and no submit: open the draft, attach the cover on step 2,
 read it back, then Submit.
+
+submitted: 2026-12-16, cover attached on step 2; Activities 429 -> 430, Drafts 2 -> 1
