@@ -35,7 +35,15 @@ AGENTS = ["researcher", "judge", "content_builder"]
 # Extra suites: evals/<suite>/ run against an agent other than its own name.
 # judge_coffee_ab: the original pass_coffee findings beside the version with the
 # three topics the judge asked for, to measure the effect of those topics alone.
-SUITES = {**{a: a for a in AGENTS}, "judge_coffee_ab": "judge"}
+# judge_shallow: research the Nova 2 Lite researcher wrote in strands-multi-agent-loop-bedrock-evals,
+# labeled with the verdict Claude Sonnet 4.6 would have given.
+# judge_shallow_loop: the same research in the Strands loop's wording.
+SUITES = {
+    **{a: a for a in AGENTS},
+    "judge_coffee_ab": "judge",
+    "judge_shallow": "judge",
+    "judge_shallow_loop": "judge",
+}
 PASSED = 1  # EvalStatus.PASSED in ADK's result files
 # Reported by ADK on every case; informational, not pass/fail.
 EFFICIENCY = {"tool_call_count_v1", "inference_call_count_v1", "token_usage_v1", "invocation_duration_v1"}

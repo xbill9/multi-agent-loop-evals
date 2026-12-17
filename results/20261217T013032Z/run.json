@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-12-17T01:30:32Z",
+  "num_runs": 20,
+  "agents": [
+    "judge_shallow_loop"
+  ],
+  "agents_dir": "/home/xbill/multi-agent-loop/codelab-complete/agents",
+  "agents_commit": "4cb85af4838de3d2d67ef8bf88322f97852a6680",
+  "agents_dirty": false,
+  "models": {
+    "judge": "gemini-3-flash-preview"
+  },
+  "backend": "gemini",
+  "google_adk": "2.16.1",
+  "versions": "google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1",
+  "python": "3.14.7"
+}

@@ -2,6 +2,20 @@
 
 Measured results, newest first.
 
+## 2026-12-16: the judge on the Strands loop's own research, two wordings, 20 runs per case
+
+Two new judge suites built in [strands-multi-agent-loop-bedrock-evals](https://github.com/xbill9/strands-multi-agent-loop-bedrock-evals) (`eval/make_shallow_fixtures.py`): the 20 round-1 research texts the Nova 2 Lite researcher wrote in its two Strands Evals experiments, every one passed by the in-loop Nova judge, each labeled with the verdict Claude Sonnet 4.6 gave as a strict editor (15 pass, 5 fail; reasons in `evals/judge_shallow/judge_shallow.sources.json`). `judge_shallow` sends them in this suite's wording (`Create a course about X.` / `research_findings:`); `judge_shallow_loop` sends the same texts as the Strands graph does (`Original Task: X`, `Inputs from previous nodes:`, `From researcher:`, `  - Agent: <research>`, four text parts).
+
+Setup from each `run.json`: agents at `multi-agent-loop` `4cb85af`, clean, `gemini-3-flash-preview`, google-adk 2.16.1, Gemini API, 20 runs per case, 0 errored. `make eval-shallow` and `make eval-shallow-loop` exit 1 because cases miss their labels.
+
+| Times judged pass | `judge_shallow` (`results/20261217T011748Z/`) | `judge_shallow_loop` (`results/20261217T013032Z/`) |
+| --- | --- | --- |
+| Sonnet: pass, 15 texts | 42 of 300 | 59 of 300 |
+| Sonnet: fail, 5 texts | 6 of 100 | 6 of 100 |
+| Texts failed by majority | 18 of 20 | 17 of 20 |
+
+The Gemini judge fails most of this research in either wording; the texts it passes most are the four longest, on the history of the bicycle. The Nova judge on the same texts passed 255 of 400 calls in this suite's wording and 392 of 400 in the loop's (counts and per-case table in that repo's `docs/evidence/judge-shallow-summary.txt`). The labels are one model's opinion; none of the texts were fact-checked here.
+
 ## 2026-12-13: all three agents and the coffee comparison on google-adk 2.16.1, 20 runs per case
 
 Setup from each `run.json`: agents at `multi-agent-loop` `4cb85af`, clean, `gemini-3-flash-preview`; `google-adk==2.16.1, google-genai==3.9.0, opentelemetry-api==1.46.1` (stamped when each run started); Gemini API. 0 runs errored.

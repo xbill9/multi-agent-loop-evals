@@ -21,7 +21,7 @@ EVAL_ENV = GOOGLE_GENAI_USE_VERTEXAI=true GOOGLE_CLOUD_LOCATION=global \
 	GOOGLE_CLOUD_PROJECT="$${GOOGLE_CLOUD_PROJECT:-$$(gcloud config get-value project 2>/dev/null)}"
 endif
 
-.PHONY: all help agents install lint test check eval eval-researcher eval-judge eval-content eval-coffee-ab clean
+.PHONY: all help agents install lint test check eval eval-researcher eval-judge eval-content eval-coffee-ab eval-shallow eval-shallow-loop clean
 
 all: help
 
@@ -34,6 +34,8 @@ help:
 	@echo "make eval             live: all three evalsets, results in results/<timestamp>/"
 	@echo "make eval-researcher  live: researcher only (also eval-judge, eval-content)"
 	@echo "make eval-coffee-ab   live: judge on the coffee findings with and without three topics"
+	@echo "make eval-shallow     live: judge on the Nova researcher's own research, labeled by Sonnet 4.6"
+	@echo "make eval-shallow-loop live: the same research in the Strands loop's wording"
 	@echo "make clean            remove __pycache__ and .ruff_cache"
 	@echo ""
 	@echo "BACKEND=vertex (default, ADC) or BACKEND=gemini (key in GEMINI_KEY_FILE)"
@@ -73,6 +75,12 @@ eval-content: agents
 
 eval-coffee-ab: agents
 	$(EVAL_ENV) python3 scripts/run_evals.py judge_coffee_ab --num-runs $(NUM_RUNS)
+
+eval-shallow: agents
+	$(EVAL_ENV) python3 scripts/run_evals.py judge_shallow --num-runs $(NUM_RUNS)
+
+eval-shallow-loop: agents
+	$(EVAL_ENV) python3 scripts/run_evals.py judge_shallow_loop --num-runs $(NUM_RUNS)
 
 clean:
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +
